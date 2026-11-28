@@ -43,6 +43,9 @@ td.ou-wait { color: #94a3b8; }
 .tg.live-chg { background: #fff7ed; color: #c2410c; border: 1px solid #fdba74; font-weight: 600; }
 .live-dc { margin-top: 2px; font-size: .66rem; line-height: 1.35; color: #c2410c; white-space: nowrap; }
 .live-dc b { color: #ea580c; }
+/* 未通过筛选的灰行不要盖掉临盘橙字（tr.nopass td 特异性更高） */
+tr.nopass td .live-dc { color: #c2410c; }
+tr.nopass td .live-dc b { color: #ea580c; }
 .live-dc em { font-style: normal; color: #94a3b8; }
 .dc-init { font-size: .62rem; color: #64748b; margin-right: 2px; }
 td.up { text-align: center; }
