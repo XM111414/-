@@ -1,9 +1,9 @@
 {
  "meta": {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29 22:55:02",
-  "total": 101,
-  "with_micro": 99,
+  "updated_at": "2026-11-29 23:58:25",
+  "total": 99,
+  "with_micro": 97,
   "coverage": 98.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
@@ -4365,71 +4365,6 @@
    "total_p": 67.9,
    "grade": "B"
   },
-  "209": {
-   "mid": "4552265",
-   "n_companies": 57,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    57
-   ],
-   "close_votes": [
-    0,
-    0,
-    57
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 38,
-    "平局": 34,
-    "客胜": 36
-   },
-   "avg_open": [
-    2.656,
-    3.566,
-    2.337
-   ],
-   "avg_close": [
-    2.686,
-    3.595,
-    2.345
-   ],
-   "close_probs": [
-    34.57,
-    25.83,
-    39.6
-   ],
-   "entropy": 1.0837,
-   "dispersion": [
-    3.44,
-    3.12,
-    2.63
-   ],
-   "variance": [
-    0.009,
-    0.013,
-    0.004
-   ],
-   "kelly_max": 0.99,
-   "kelly_over1": 0,
-   "payout_avg": 0.928,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-11-29 13:01:25",
-   "last_time_ms": 1795928485036,
-   "quality": "ok",
-   "home": "海牙",
-   "away": "乌德勒支",
-   "league": "荷甲",
-   "time": "19:10",
-   "match_date": "2026-11-29",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 71.3,
-   "grade": "A"
-  },
   "227": {
    "mid": "4552267",
    "n_companies": 56,
@@ -5858,71 +5793,6 @@
    "handicap": 0,
    "double_choice": "客胜+主胜",
    "total_p": 71.6,
-   "grade": "B"
-  },
-  "208": {
-   "mid": "4577949",
-   "n_companies": 48,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    48,
-    0,
-    0
-   ],
-   "close_votes": [
-    48,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 24,
-    "平局": 24,
-    "客胜": 23
-   },
-   "avg_open": [
-    1.964,
-    3.385,
-    3.28
-   ],
-   "avg_close": [
-    1.97,
-    3.403,
-    3.334
-   ],
-   "close_probs": [
-    46.09,
-    26.68,
-    27.23
-   ],
-   "entropy": 1.0637,
-   "dispersion": [
-    2.7,
-    3.17,
-    4.51
-   ],
-   "variance": [
-    0.003,
-    0.012,
-    0.023
-   ],
-   "kelly_max": 0.98,
-   "kelly_over1": 0,
-   "payout_avg": 0.907,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-11-29 13:06:31",
-   "last_time_ms": 1795928791559,
-   "quality": "ok",
-   "home": "佩纳菲耶尔",
-   "away": "本菲卡B队",
-   "league": "葡甲",
-   "time": "18:55",
-   "match_date": "2026-11-29",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 68.3,
    "grade": "B"
   },
   "308": {
