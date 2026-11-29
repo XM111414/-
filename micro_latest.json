@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29 18:31:38",
+  "updated_at": "2026-11-29 21:27:58",
   "total": 123,
-  "with_micro": 118,
-  "coverage": 95.9,
+  "with_micro": 121,
+  "coverage": 98.4,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -7679,6 +7679,201 @@
    "double_choice": "客胜+主胜",
    "total_p": 72.0,
    "grade": "B"
+  },
+  "237": {
+   "mid": "4568960",
+   "n_companies": 10,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    10,
+    0,
+    0
+   ],
+   "close_votes": [
+    10,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 3,
+    "平局": 3,
+    "客胜": 2
+   },
+   "avg_open": [
+    2.293,
+    3.342,
+    2.806
+   ],
+   "avg_close": [
+    2.298,
+    3.327,
+    2.81
+   ],
+   "close_probs": [
+    39.86,
+    27.53,
+    32.6
+   ],
+   "entropy": 1.0871,
+   "dispersion": [
+    3.52,
+    3.43,
+    3.28
+   ],
+   "variance": [
+    0.007,
+    0.013,
+    0.009
+   ],
+   "kelly_max": 0.96,
+   "kelly_over1": 0,
+   "payout_avg": 0.917,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-11-29 21:09:56",
+   "last_time_ms": 1795957796294,
+   "quality": "ok",
+   "home": "亚布洛内茨",
+   "away": "帕尔杜比采",
+   "league": "捷克甲",
+   "time": "21:55",
+   "match_date": "2026-11-29",
+   "handicap": 0,
+   "double_choice": "客胜+主胜",
+   "total_p": 70.1,
+   "grade": "A"
+  },
+  "238": {
+   "mid": "4568956",
+   "n_companies": 24,
+   "open_fav": "客胜",
+   "close_fav": "客胜",
+   "open_votes": [
+    0,
+    0,
+    24
+   ],
+   "close_votes": [
+    0,
+    0,
+    24
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 8,
+    "平局": 7,
+    "客胜": 7
+   },
+   "avg_open": [
+    4.143,
+    3.662,
+    1.746
+   ],
+   "avg_close": [
+    4.163,
+    3.666,
+    1.743
+   ],
+   "close_probs": [
+    22.1,
+    25.1,
+    52.79
+   ],
+   "entropy": 1.0178,
+   "dispersion": [
+    5.92,
+    3.72,
+    2.46
+   ],
+   "variance": [
+    0.061,
+    0.019,
+    0.002
+   ],
+   "kelly_max": 1.02,
+   "kelly_over1": 2,
+   "payout_avg": 0.919,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-11-29 21:09:56",
+   "last_time_ms": 1795957796424,
+   "quality": "ok",
+   "home": "布尔诺兵工厂",
+   "away": "比尔森胜利",
+   "league": "捷克甲",
+   "time": "21:55",
+   "match_date": "2026-11-29",
+   "handicap": 1,
+   "double_choice": "主胜+客胜",
+   "total_p": 72.0,
+   "grade": "A"
+  },
+  "214": {
+   "mid": "4568966",
+   "n_companies": 37,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    37,
+    0,
+    0
+   ],
+   "close_votes": [
+    37,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 21,
+    "平局": 21,
+    "客胜": 21
+   },
+   "avg_open": [
+    1.178,
+    6.882,
+    11.476
+   ],
+   "avg_close": [
+    1.168,
+    7.091,
+    11.931
+   ],
+   "close_probs": [
+    79.2,
+    13.05,
+    7.75
+   ],
+   "entropy": 0.6486,
+   "dispersion": [
+    2.19,
+    7.86,
+    12.87
+   ],
+   "variance": [
+    0.001,
+    0.31,
+    2.359
+   ],
+   "kelly_max": 1.33,
+   "kelly_over1": 9,
+   "payout_avg": 0.923,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-11-29 21:10:24",
+   "last_time_ms": 1795957824407,
+   "quality": "ok",
+   "home": "布拉格斯拉维亚",
+   "away": "俄斯特拉发",
+   "league": "捷克甲",
+   "time": "19:55",
+   "match_date": "2026-11-29",
+   "handicap": -2,
+   "double_choice": "客胜+主胜",
+   "total_p": 72.0,
+   "grade": "A"
   }
  }
 }
