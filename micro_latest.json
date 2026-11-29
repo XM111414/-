@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-11-29",
-  "updated_at": "2026-11-29 17:17:19",
+  "updated_at": "2026-11-29 18:31:38",
   "total": 123,
   "with_micro": 118,
   "coverage": 95.9,
@@ -2547,58 +2547,58 @@
   },
   "207": {
    "mid": "4568083",
-   "n_companies": 36,
+   "n_companies": 39,
    "open_fav": "客胜",
    "close_fav": "客胜",
    "open_votes": [
     0,
     0,
-    36
+    39
    ],
    "close_votes": [
     0,
     0,
-    36
+    39
    ],
    "flip": false,
    "moved": {
-    "主胜": 31,
-    "平局": 17,
-    "客胜": 30
+    "主胜": 26,
+    "平局": 20,
+    "客胜": 31
    },
    "avg_open": [
-    2.849,
-    3.264,
-    2.226
+    2.837,
+    3.262,
+    2.235
    ],
    "avg_close": [
-    2.994,
-    3.294,
-    2.158
+    2.864,
+    3.276,
+    2.242
    ],
    "close_probs": [
-    30.34,
-    27.57,
-    42.09
+    31.73,
+    27.74,
+    40.53
    ],
-   "entropy": 1.0813,
+   "entropy": 1.086,
    "dispersion": [
-    4.25,
-    3.5,
-    3.71
+    5.31,
+    4.1,
+    5.14
    ],
    "variance": [
-    0.016,
-    0.013,
-    0.006
+    0.023,
+    0.018,
+    0.013
    ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.908,
+   "kelly_max": 1.05,
+   "kelly_over1": 1,
+   "payout_avg": 0.906,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-11-29 17:08:38",
-   "last_time_ms": 1795943318883,
+   "first_time": "2026-11-29 18:23:22",
+   "last_time_ms": 1795947802630,
    "quality": "ok",
    "home": "韦尔斯赫塔",
    "away": "FAC维也纳",
