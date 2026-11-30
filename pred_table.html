@@ -10,13 +10,13 @@ body { font-family: -apple-system, 'Segoe UI', 'Microsoft YaHei', sans-serif; ba
 .wrap { max-width: 1080px; margin: 0 auto; }
 header { background: linear-gradient(135deg, #1848c0, #2a5fd0); color: white; border-radius: 14px; padding: 26px 28px; margin-bottom: 18px; box-shadow: 0 6px 20px rgba(24,72,192,.25); }
 header h1 { font-size: 1.35rem; margin-bottom: 6px; }
-header p { opacity: .85; font-size: .88rem; }
-header p.ts { margin-top: 7px; font-size: .8rem; opacity: .95; }
+header p { color: #e6edfb; font-size: .88rem; }
+header p.ts { margin-top: 7px; font-size: .8rem; color: #eef4ff; }
 header p.ts b { font-weight: 600; }
 header p.ts .sep { opacity: .55; margin: 0 6px; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 18px; }
 .card { background: white; border-radius: 10px; padding: 14px; text-align: center; border: 1px solid #e2e8f0; }
-.card .l { font-size: .75rem; color: #64748b; }
+.card .l { font-size: .75rem; color: #556273; }
 .card .v { font-size: 1.35rem; font-weight: 700; color: #1848c0; margin-top: 2px; }
 .card.hl { background: #eef4ff; border-color: #1848c0; }
 .card.hl .v { color: #1848c0; }
@@ -27,36 +27,35 @@ table { width: 100%; border-collapse: collapse; font-size: .83rem; }
 th { background: #f1f5f9; padding: 9px 8px; text-align: center; font-weight: 600; color: #475569; border-bottom: 2px solid #e2e8f0; white-space: nowrap; }
 td { padding: 7px 8px; border-bottom: 1px solid #f1f5f9; text-align: center; white-space: nowrap; }
 td.l { text-align: left; font-weight: 500; }
-td.seq { font-weight: 700; color: #64748b; }
+td.seq { font-weight: 700; color: #556273; }
 td.hc { font-weight: 700; color: #1848c0; }
 tr.pass td { background: #f0fdf4; }
-tr.pass td:first-child { border-left: 3px solid #15803d; }
-tr.nopass td { color: #94a3b8; }
-tr.nopass td b { color: #94a3b8; }
+tr.nopass td { color: #5f6f88; }
+tr.nopass td b { color: #5f6f88; }
 td.ou-big { color: #c2410c; font-weight: 600; }
 td.ou-small { color: #1d4ed8; font-weight: 600; }
-td.ou-wait { color: #94a3b8; }
+td.ou-wait { color: #5f6f88; }
 .tg { display: inline-block; font-size: .68rem; padding: 1px 6px; border-radius: 8px; margin-left: 3px; }
 .tg.warn { background: #fffbeb; color: #b45309; }
 .tg.blue { background: #eff6ff; color: #1d4ed8; }
 .tg.red { background: #fef2f2; color: #b91c1c; }
-.tg.gray { background: #f1f5f9; color: #64748b; }
+.tg.gray { background: #f1f5f9; color: #556273; }
 .tg.started { background: #fee2e2; color: #b91c1c; font-weight: 600; }
 /* 初盘/临盘变动标识（2026-11-29）：初盘锁定，临盘重算不同则橙色提示 */
 .tg.live-chg { background: #fff7ed; color: #c2410c; border: 1px solid #fdba74; font-weight: 600; }
 .live-dc { margin-top: 2px; font-size: .66rem; line-height: 1.35; color: #c2410c; white-space: nowrap; }
-.live-dc b { color: #ea580c; }
+.live-dc b { color: #9a3412; }
 /* 未通过筛选的灰行不要盖掉临盘橙字（tr.nopass td 特异性更高） */
 tr.nopass td .live-dc { color: #c2410c; }
-tr.nopass td .live-dc b { color: #ea580c; }
-.live-dc em { font-style: normal; color: #94a3b8; }
-.dc-init { font-size: .62rem; color: #64748b; margin-right: 2px; }
+tr.nopass td .live-dc b { color: #9a3412; }
+.live-dc em { font-style: normal; color: #5f6f88; }
+.dc-init { font-size: .62rem; color: #556273; margin-right: 2px; }
 td.up { text-align: center; }
 .up-detail { display: none; }
 .up-badge {
   display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 1px; min-width: 44px; padding: 2px 6px 1px; border-radius: 8px;
-  border: 1px solid #e2e8f0; background: #f6f8fb; color: #94a3b8; line-height: 1.05;
+  gap: 1px; min-width: 44px; padding: 3px 6px 5px; border-radius: 8px;
+  border: 1px solid #e2e8f0; background: #f6f8fb; color: #5f6f88; line-height: 1.05;
 }
 .up-badge b { font-size: .84rem; font-weight: 800; letter-spacing: -.2px; }
 .up-badge i { font-style: normal; font-size: .52rem; letter-spacing: -.5px; }
@@ -66,62 +65,62 @@ td.up { text-align: center; }
   background: #e2e8f0; color: #475569;
 }
 .up-st3 .up-lv { background: #fde68a; color: #92400e; }
-.up-st4 .up-lv, .up-st5 .up-lv { background: rgba(255,255,255,.25); color: #fff; }
+.up-st4 .up-lv, .up-st5 .up-lv { background: rgba(60,14,0,.45); color: #fff; }
 .up-st3 { border-color: #f5d9a0; background: #fff8e8; color: #a16207; }
-.up-st3 i { color: #d97706; }
+.up-st3 i { color: #92400e; }
 .up-st4 {
-  border-color: #ea580c; color: #fff;
-  background: linear-gradient(135deg, #fb923c, #ea580c);
+  border-color: #9a3412; color: #fff;
+  background: linear-gradient(135deg, #c2410c, #9a3412);
   box-shadow: 0 1px 5px rgba(234, 88, 12, .30);
 }
 .up-st5 {
   border-color: #b91c1c; color: #fff;
-  background: linear-gradient(135deg, #f87171, #b91c1c);
+  background: linear-gradient(135deg, #dc2626, #991b1b);
   box-shadow: 0 1px 7px rgba(220, 38, 38, .38);
 }
-.up-st4 i, .up-st5 i { color: #fff; opacity: .92; }
+.up-st4 i, .up-st5 i { color: #fff; }
 /* 爆冷五维星形弹层（2026-11-21）：点击徽章弹出，五维分画成五角星 */
 .up-badge[data-up-i] { cursor: pointer; transition: transform .12s; }
 .up-badge[data-up-i]:hover { transform: translateY(-1px); }
-.up-badge[data-up-i]:focus-visible { outline: 2px solid #f59e0b; outline-offset: 2px; }
+.up-badge[data-up-i]:focus-visible { outline: 2px solid #a16207; outline-offset: 2px; }
 .up-modal[hidden] { display: none; }
 .up-modal { position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 24px 16px; }
 .up-mask { position: absolute; inset: 0; background: rgba(12,22,40,.55); }
 .up-sheet { position: relative; width: min(430px, 100%); max-height: 90vh; overflow: auto; background: #fff; border-radius: 16px; box-shadow: 0 24px 64px rgba(8,18,36,.35); }
 .up-sheet-head { position: sticky; top: 0; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 14px 18px 12px; background: linear-gradient(135deg,#fff7ed,#fff); border-bottom: 1px solid #e2e8f0; }
 .up-sheet-head h3 { margin: 0; font-size: 1rem; }
-.up-sheet-head p { margin: 2px 0 0; font-size: .72rem; color: #64748b; }
+.up-sheet-head p { margin: 2px 0 0; font-size: .72rem; color: #556273; }
 .up-close { border: 0; background: #f1f5f9; width: 30px; height: 30px; border-radius: 50%; font-size: 1.05rem; line-height: 1; cursor: pointer; color: #475569; }
 .up-sheet-body { padding: 14px 18px 20px; }
 .up-hero { display: flex; align-items: baseline; gap: 10px; justify-content: center; }
 .up-num { font-size: 2rem; font-weight: 800; line-height: 1; }
-.up-stars { color: #f59e0b; font-size: .9rem; letter-spacing: 1px; }
+.up-stars { color: #a16207; font-size: .9rem; letter-spacing: 1px; }
 .up-lvx { font-size: .7rem; font-weight: 700; color: #fff; padding: 1px 8px; border-radius: 999px; }
 .up-star { display: block; width: 100%; max-width: 320px; margin: 6px auto 0; }
-.up-star .up-st-name { font-size: 11px; fill: #64748b; }
+.up-star .up-st-name { font-size: 11px; fill: #556273; }
 .up-star .up-st-val { font-size: 12px; font-weight: 700; fill: #1e293b; }
-.up-scale { text-align: center; font-size: .66rem; color: #64748b; margin-top: 2px; }
+.up-scale { text-align: center; font-size: .66rem; color: #556273; margin-top: 2px; }
 .up-tipbox { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: #fff7ed; border: 1px solid #fed7aa; font-size: .76rem; line-height: 1.65; color: #7c2d12; }
 /* 五边形点击交互（2026-11-21）：点顶点/维度名查看该维原始明细 */
 .up-vtx, .up-lbl { cursor: pointer; }
 .up-vtx:hover .dot, .up-vtx.on .dot { stroke: #fff; stroke-width: 2.6; }
 .up-lbl:hover { fill: #0f172a; }
 .updim-box { margin-top: 10px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 10px 12px; background: #f8fafd; }
-.updim-hint { color: #64748b; font-size: .72rem; text-align: center; line-height: 1.6; }
+.updim-hint { color: #556273; font-size: .72rem; text-align: center; line-height: 1.6; }
 .updim-head { display: flex; justify-content: space-between; align-items: baseline; font-size: .78rem; margin-bottom: 6px; }
 .updim-head b { color: #1e293b; }
 .updim-head .v { color: #b45309; font-weight: 700; }
 .updim-row { display: flex; justify-content: space-between; gap: 10px; font-size: .72rem; padding: 3px 0; border-top: 1px dashed #e7edf6; }
 .updim-row:first-of-type { border-top: 0; }
-.updim-row span { color: #64748b; }
+.updim-row span { color: #556273; }
 .updim-row b { color: #1e293b; font-weight: 600; text-align: right; }
-.updim-note { margin-top: 6px; font-size: .66rem; color: #94a3b8; }
+.updim-note { margin-top: 6px; font-size: .66rem; color: #5f6f88; }
 @media (max-width: 640px) {
   .up-modal { align-items: flex-end; padding: 0; }
   .up-sheet { width: 100%; max-height: 88vh; border-radius: 18px 18px 0 0; }
 }
-.legend { font-size: .78rem; color: #64748b; margin: 12px 2px 8px; line-height: 1.7; }
-footer { text-align: center; color: #94a3b8; font-size: .78rem; padding: 18px 0 6px; }
+.legend { font-size: .78rem; color: #556273; margin: 12px 2px 8px; line-height: 1.7; }
+footer { text-align: center; color: #5f6f88; font-size: .78rem; padding: 18px 0 6px; }
 @media (max-width: 720px) {
   td, th { padding: 6px 5px; font-size: .78rem; }
   /* 爆冷明细（2026-11-21）：手机端在徽章下方展开五维分 */
@@ -129,9 +128,12 @@ footer { text-align: center; color: #94a3b8; font-size: .78rem; padding: 18px 0 
   td.up .up-detail { display: block; margin-top: 2px; text-align: left; }
   td.up .up-detail em {
     display: block; font-style: normal; font-size: .58rem; line-height: 1.35;
-    color: #64748b; white-space: normal;
+    color: #556273; white-space: normal;
   }
 }
+.up-badge i, .up-badge .up-lv, .tg, .live-dc, .dc-init, .up-scale, .updim-note,
+td.up .up-detail em { font-size: 11px; line-height: 1.4; }
+.up-badge i, .up-badge .up-lv { line-height: 1.25; }
 </style>
 <meta http-equiv="refresh" content="600"></head>
 <body>
@@ -139,7 +141,7 @@ footer { text-align: center; color: #94a3b8; font-size: .78rem; padding: 18px 0 
 <header>
 <h1>北京单场预测表 · 2026-11-30 第26121期</h1>
 <p>小明同学，VX：AXMFF0101 · 数据源：bjlot官网 + v5算法引擎</p>
-<p class="ts">数据刷新 <b>2026-11-30 21:09</b><span class="sep">|</span>场次上架（首次收录） <b>2026-11-30 11:45</b></p>
+<p class="ts">数据刷新 <b>2026-11-30 22:56</b><span class="sep">|</span>场次上架（首次收录） <b>2026-11-30 11:45</b></p>
 </header>
 <div class="cards">
 <div class="card"><div class="l">总场次</div><div class="v">12</div></div>
@@ -222,9 +224,9 @@ footer { text-align: center; color: #94a3b8; font-size: .78rem; padding: 18px 0 
   var KEYS = ['strength', 'market', 'motivation', 'history', 'activity'];
   var LV = {
     5: { t: '强', c: '#dc2626' },
-    4: { t: '较强', c: '#ea580c' },
-    3: { t: '中', c: '#d97706' },
-    2: { t: '弱', c: '#94a3b8' }
+    4: { t: '较强', c: '#9a3412' },
+    3: { t: '中', c: '#92400e' },
+    2: { t: '弱', c: '#5f6f88' }
   };
   var modal, bodyEl, subEl, lastFocus;
   var curDetails = {}, curVals = [];
