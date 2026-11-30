@@ -2118,7 +2118,8 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
      去掉分区文字标签与多余分隔线，压缩卡片纵向高度。 */
   #pred-all-body tr, #pred-passed-body tr {
     grid-template-areas:
-      "seq time league"
+      "seq time ."
+      "league league league"
       "teams teams teams"
       "upset upset upset"
       "double double double"
@@ -2126,15 +2127,16 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
       "ms ms refbtn"
       "status status status";
     grid-template-columns: auto auto minmax(0, 1fr);
-    padding: 8px 10px;
-    margin-bottom: 8px;
-    gap: 3px 8px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    gap: 5px 8px;
   }
 
   /* 优化筛选表无筛选列，去掉 status 行 */
   #pred-passed-body tr {
     grid-template-areas:
-      "seq time league"
+      "seq time ."
+      "league league league"
       "teams teams teams"
       "upset upset upset"
       "double double double"
@@ -2145,7 +2147,8 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
   /* 展开参考列（同赔/7M；ST/YC已于2026-10-07移除） */
   #pred-all-body tr.ref-open {
     grid-template-areas:
-      "seq time league"
+      "seq time ."
+      "league league league"
       "teams teams teams"
       "upset upset upset"
       "double double double"
@@ -2157,7 +2160,8 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
   }
   #pred-passed-body tr.ref-open {
     grid-template-areas:
-      "seq time league"
+      "seq time ."
+      "league league league"
       "teams teams teams"
       "upset upset upset"
       "double double double"
@@ -2186,6 +2190,41 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
     border: 1px solid var(--rule);
     border-radius: 8px;
   }
+  /* 联赛/情报标签：独立整行，避免固定列宽导致省略 */
+  #pred-all-body .col-league, #pred-passed-body .col-league, #review-body .col-league {
+    display: flex; align-items: center; flex-wrap: wrap;
+    gap: 4px 6px; min-width: 0;
+    padding-top: 4px; border-top: 1px dashed var(--rule);
+  }
+  #pred-all-body .col-league .zx-tag, #pred-passed-body .col-league .zx-tag, #review-body .col-league .zx-tag {
+    display: inline-block; width: auto; max-width: 100%;
+    flex: 0 0 auto; margin: 0; overflow: visible; text-overflow: clip;
+  }
+  #pred-all-body .col-teams, #pred-passed-body .col-teams, #review-body .col-teams {
+    flex-wrap: wrap; gap: 3px 4px; min-width: 0;
+  }
+  #pred-all-body .col-odds, #pred-passed-body .col-odds, #review-body .col-odds {
+    flex-wrap: wrap; justify-content: center; gap: 2px 4px;
+  }
+
+  /* 爆冷徽章：2 行 2 列，替代四行竖排 */
+  #pred-all-body .col-upset .up-badge,
+  #pred-passed-body .col-upset .up-badge,
+  #review-body .col-upset .up-badge {
+    display: inline-grid; grid-template-columns: auto auto;
+    grid-template-areas: "num stars" "lv pc";
+    align-items: center; justify-items: center;
+    column-gap: 5px; row-gap: 0;
+    min-width: 82px; padding: 4px 8px 5px;
+  }
+  #pred-all-body .col-upset .up-badge b, #pred-passed-body .col-upset .up-badge b, #review-body .col-upset .up-badge b { grid-area: num; }
+  #pred-all-body .col-upset .up-badge i, #pred-passed-body .col-upset .up-badge i, #review-body .col-upset .up-badge i { grid-area: stars; }
+  #pred-all-body .col-upset .up-badge .up-lv, #pred-passed-body .col-upset .up-badge .up-lv, #review-body .col-upset .up-badge .up-lv { grid-area: lv; }
+  #pred-all-body .col-upset .up-badge .up-pc, #pred-passed-body .col-upset .up-badge .up-pc, #review-body .col-upset .up-badge .up-pc { grid-area: pc; }
+  #pred-all-body .col-upset .up-dims, #pred-passed-body .col-upset .up-dims, #review-body .col-upset .up-dims {
+    font-size: 11px; line-height: 1.45; overflow-wrap: anywhere;
+  }
+
   #pred-all-body .col-upset::before, #pred-passed-body .col-upset::before {
     content: "爆冷";
     flex: 0 0 auto;
@@ -2248,7 +2287,7 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
   }
   #pred-all-body .col-ms .ms-open, #pred-passed-body .col-ms .ms-open {
     width: 100%;
-    min-height: 34px;
+    min-height: 40px;
     padding: 5px 8px;
     font-size: 0.72rem;
     justify-content: center;
@@ -2285,7 +2324,7 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
   .ref-toggle {
     width: 100%;
     padding: 5px 8px;
-    min-height: 34px;
+    min-height: 40px;
     font-size: 0.72rem;
     font-weight: 600;
     color: var(--accent);
@@ -2476,16 +2515,13 @@ tr.kelly-trap td:first-child { background: #fef3c7; }
   
   #pred-all-body .col-status {
     grid-area: status;
-    text-align: left;
-    width: auto;
-    max-width: none;
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    gap: 2px 6px;
-    padding: 2px 0 0;
+    display: flex; flex-direction: column; align-items: flex-start;
+    text-align: left; width: auto; max-width: none;
+    gap: 3px; padding: 5px 0 0;
+    border-top: 1px dashed var(--rule);
   }
-  #pred-all-body .col-status .f-badge { font-size: 0.62rem; padding: 1px 6px; }
-  #pred-all-body .col-status .f-reason { font-size: 0.68rem; line-height: 1.35; text-align: left; }
+  #pred-all-body .col-status .f-badge { font-size: 11px; padding: 2px 7px; }
+  #pred-all-body .col-status .f-reason { font-size: 11.5px; line-height: 1.45; text-align: left; }
   
   /* 复盘卡片布局（2026-11-19 紧凑版：头部并入开赛时间，赛果/比分/状态同行） */
   #review-body tr {
@@ -3111,13 +3147,20 @@ tbody tr:hover:not(.match-hit):not(.match-miss):not(.filtered-out) { background:
   /* 昨日复盘卡片：新增「爆冷」整行（与今日预测卡同款，含亚盘弹层） */
   #review-body tr {
     grid-template-areas:
-      "seq time league"
+      "seq time ."
+      "league league league"
       "teams teams teams"
       "upset upset upset"
       "pred pred pred"
       "odds odds odds"
-      "actual score status";
+      "actual score ."
+      "status status status";
   }
+  #review-body .col-status {
+    display: flex; flex-direction: column; align-items: flex-start;
+    gap: 3px; padding-top: 4px; border-top: 1px dashed var(--rule);
+  }
+  #review-body .col-status .f-reason { font-size: 11.5px; line-height: 1.45; }
   #review-body .col-upset {
     grid-area: upset; display: flex; align-items: center; justify-content: flex-start;
     flex-wrap: wrap; gap: 6px 8px; width: auto; padding: 5px 8px;
@@ -3250,6 +3293,11 @@ tbody tr:hover:not(.match-hit):not(.match-miss):not(.filtered-out) { background:
 .so-pct,
 .up-lv { font-size: 11px; }
 .up-badge i, .up-badge .up-lv, .up-badge .up-pc { line-height: 1.25; }
+.col-odds .odd i, .ms-sub, .up-tip { font-size: 11px; }
+.ms-open .ms-sub { font-size: 11px; }
+#pred-all-body .col-upset .up-tip,
+#pred-passed-body .col-upset .up-tip,
+#review-body .col-upset .up-tip { font-size: 11px; }
 thead th { font-size: 11.5px; }
 
 </style>
