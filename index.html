@@ -122,59 +122,17 @@ body {
 .highlight-row .val { font-weight: 600; color: var(--ink); }
 .highlight-row .val.up { color: var(--accent2); }
 .highlight-row .val.down { color: var(--danger); }
-.link-box { display: flex; gap: 8px; margin-bottom: 14px; }
-.link-input {
-  flex: 1;
-  padding: 10px 12px;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  font-size: 0.78rem;
-  color: var(--muted);
-  background: #f8fafc;
-  outline: none;
-  font-family: inherit;
-}
-.copy-btn {
-  padding: 10px 16px;
-  background: var(--accent);
-  color: white;
-  border: none;
-  border-radius: 8px;
-  font-size: 0.82rem;
-  cursor: pointer;
-  transition: all 0.2s;
-  font-weight: 500;
-  white-space: nowrap;
-}
-.copy-btn:hover { background: #2563eb; transform: translateY(-1px); }
-.copy-btn:active { transform: translateY(0); }
-.copy-btn.copied { background: var(--accent2); }
-.share-buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
-.share-btn {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
-  padding: 12px 6px;
-  background: #f8fafc;
-  border: 1px solid var(--rule);
+.shop-note {
+  margin-top: 6px;
+  padding: 14px 16px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
   border-radius: 10px;
-  cursor: pointer;
-  transition: all 0.2s;
-  font-size: 0.72rem;
-  color: var(--ink);
+  text-align: center;
 }
-.share-btn:hover {
-  border-color: var(--accent);
-  background: #eff6ff;
-  transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.15);
-}
-.share-btn .icon { font-size: 1.3rem; }
-.share-btn.wechat:hover { border-color: #07c160; background: #f0fdf4; }
-.share-btn.weibo:hover { border-color: #e6162d; background: #fef2f2; }
-.share-btn.qq:hover { border-color: #12b7f5; background: #f0f9ff; }
-.share-btn.link:hover { border-color: var(--accent); background: #eff6ff; }
+.shop-note-title { font-size: 0.9rem; font-weight: 600; color: #92400e; }
+.shop-note-desc { margin-top: 4px; font-size: 0.76rem; color: #a16207; line-height: 1.6; }
+.shop-note-vx { margin-top: 6px; font-size: 0.86rem; font-weight: 600; color: #b45309; letter-spacing: 0.5px; }
 .card-footer {
   padding: 16px 24px 24px;
   text-align: center;
@@ -197,23 +155,6 @@ body {
   box-shadow: 0 6px 20px rgba(59, 130, 246, 0.5);
 }
 .footer-text { margin-top: 12px; font-size: 0.72rem; color: var(--muted); }
-.toast {
-  position: fixed;
-  top: 30px;
-  left: 50%;
-  transform: translateX(-50%) translateY(-100px);
-  background: var(--accent2);
-  color: white;
-  padding: 10px 20px;
-  border-radius: 25px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  opacity: 0;
-  transition: all 0.3s ease;
-  z-index: 9999;
-  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.4);
-}
-.toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
 @media (max-width: 480px) {
   body { padding: 12px; }
   .card-header { padding: 22px 18px; }
@@ -221,12 +162,10 @@ body {
   .stat-item { padding: 14px 8px; }
   .stat-item .value { font-size: 1.25rem; }
   .card-body { padding: 16px 18px; }
-  .share-btn { padding: 10px 4px; font-size: 0.68rem; }
 }
 </style>
-<meta http-equiv="refresh" content="600"></head>
+</head>
 <body>
-<div class="toast" id="toast">✓ 链接已复制</div>
 <div class="share-card">
   <div class="card-header">
     <h1>⚽ 每日足彩预测</h1>
@@ -315,26 +254,10 @@ body {
         <span class="val"><span class="val up">7</span> / <span class="val down">5</span></span>
       </div>
     </div>
-    <div class="section-title">
-      <span class="dot"></span>分享给好友
-    </div>
-    <div class="link-box">
-      <input type="text" class="link-input" id="shareLink" value="" readonly>
-      <button class="copy-btn" onclick="copyLink()" id="copyBtn">复制链接</button>
-    </div>
-    <div class="share-buttons">
-      <div class="share-btn wechat" onclick="shareWechat()">
-        <span class="icon">💬</span><span>微信</span>
-      </div>
-      <div class="share-btn weibo" onclick="shareWeibo()">
-        <span class="icon">📢</span><span>微博</span>
-      </div>
-      <div class="share-btn qq" onclick="shareQQ()">
-        <span class="icon">🐧</span><span>QQ</span>
-      </div>
-      <div class="share-btn link" onclick="copyLink()">
-        <span class="icon">🔗</span><span>复制</span>
-      </div>
+    <div class="shop-note">
+      <div class="shop-note-title">店家：小明同学</div>
+      <div class="shop-note-desc">制作不易，如有需要购彩，请加店家微信</div>
+      <div class="shop-note-vx">VX：AXMFF0101</div>
     </div>
   </div>
   <div class="card-footer">
@@ -342,42 +265,5 @@ body {
     <div class="footer-text">数据仅供参考，理性购彩</div>
   </div>
 </div>
-<script>
-  var shareUrl = new URL('dashboard.html', window.location.href).href;
-  document.getElementById('shareLink').value = shareUrl;
-  function copyLink() {
-    var input = document.getElementById('shareLink');
-    input.select();
-    input.setSelectionRange(0, 99999);
-    document.execCommand('copy');
-    var btn = document.getElementById('copyBtn');
-    var originalText = btn.textContent;
-    btn.textContent = '已复制 ✓';
-    btn.classList.add('copied');
-    showToast('链接已复制到剪贴板');
-    setTimeout(function() {
-      btn.textContent = originalText;
-      btn.classList.remove('copied');
-    }, 2000);
-  }
-  function showToast(msg) {
-    var toast = document.getElementById('toast');
-    toast.textContent = '✓ ' + msg;
-    toast.classList.add('show');
-    setTimeout(function() { toast.classList.remove('show'); }, 2000);
-  }
-  function shareWechat() { showToast('请截图分享到微信'); }
-  function shareWeibo() {
-    var text = encodeURIComponent('【每日足彩预测】今日12场比赛，通过筛选3场，本月命中率73.0%！小明同学推荐，来看看AI分析结果吧～');
-    var url = encodeURIComponent(shareUrl);
-    window.open('https://service.weibo.com/share/share.php?title=' + text + '&url=' + url, '_blank', 'width=600,height=400');
-  }
-  function shareQQ() {
-    var title = encodeURIComponent('每日足彩预测 - AI智能分析');
-    var summary = encodeURIComponent('今日12场比赛，通过筛选3场，本月命中率73.0%！小明同学推荐');
-    var url = encodeURIComponent(shareUrl);
-    window.open('https://connect.qq.com/widget/shareqq/index.html?title=' + title + '&summary=' + summary + '&url=' + url, '_blank', 'width=600,height=400');
-  }
-</script>
 </body>
 </html>
