@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01 12:26:28",
+  "updated_at": "2026-12-01 17:20:58",
   "total": 43,
-  "with_micro": 41,
-  "coverage": 95.3,
+  "with_micro": 42,
+  "coverage": 97.7,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -721,7 +721,7 @@
    "time": "03:40",
    "match_date": "2026-12-01",
    "handicap": -1,
-   "double_choice": "主胜+客胜",
+   "double_choice": "客胜+主胜",
    "total_p": 72.0,
    "grade": "B"
   },
@@ -1436,7 +1436,7 @@
    "time": "03:40",
    "match_date": "2026-12-01",
    "handicap": 0,
-   "double_choice": "客胜+主胜",
+   "double_choice": "客胜+平局",
    "total_p": 72.0,
    "grade": "B"
   },
@@ -2673,6 +2673,71 @@
    "handicap": 0,
    "double_choice": "客胜+平局",
    "total_p": 67.2,
+   "grade": "B"
+  },
+  "18": {
+   "mid": "4630984",
+   "n_companies": 44,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    44,
+    0,
+    0
+   ],
+   "close_votes": [
+    44,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 36,
+    "平局": 37,
+    "客胜": 32
+   },
+   "avg_open": [
+    1.456,
+    3.754,
+    6.109
+   ],
+   "avg_close": [
+    1.432,
+    3.991,
+    6.019
+   ],
+   "close_probs": [
+    62.63,
+    22.47,
+    14.9
+   ],
+   "entropy": 0.9122,
+   "dispersion": [
+    2.38,
+    4.84,
+    6.76
+   ],
+   "variance": [
+    0.001,
+    0.037,
+    0.165
+   ],
+   "kelly_max": 1.05,
+   "kelly_over1": 2,
+   "payout_avg": 0.895,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-01 17:17:31",
+   "last_time_ms": 1796116651296,
+   "quality": "ok",
+   "home": "佩特罗鲁",
+   "away": "塞普西",
+   "league": "罗马尼亚杯",
+   "time": "22:55",
+   "match_date": "2026-12-01",
+   "handicap": -1,
+   "double_choice": "主胜+客胜",
+   "total_p": 60.5,
    "grade": "B"
   }
  }
