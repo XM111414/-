@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-01",
-  "updated_at": "2026-12-01 19:12:31",
-  "total": 43,
-  "with_micro": 42,
-  "coverage": 97.7,
+  "updated_at": "2026-12-01 21:13:15",
+  "total": 41,
+  "with_micro": 40,
+  "coverage": 97.6,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -463,71 +463,6 @@
    "handicap": 0,
    "double_choice": "平局+客胜",
    "total_p": 70.8,
-   "grade": "B"
-  },
-  "13": {
-   "mid": "4621477",
-   "n_companies": 51,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    6,
-    0,
-    45
-   ],
-   "close_votes": [
-    24,
-    0,
-    27
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 48,
-    "平局": 40,
-    "客胜": 45
-   },
-   "avg_open": [
-    2.634,
-    3.494,
-    2.323
-   ],
-   "avg_close": [
-    2.522,
-    3.603,
-    2.384
-   ],
-   "close_probs": [
-    36.26,
-    25.38,
-    38.36
-   ],
-   "entropy": 1.0834,
-   "dispersion": [
-    5.27,
-    5.22,
-    5.24
-   ],
-   "variance": [
-    0.018,
-    0.035,
-    0.016
-   ],
-   "kelly_max": 1.08,
-   "kelly_over1": 3,
-   "payout_avg": 0.912,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-01 12:09:52",
-   "last_time_ms": 1796098192439,
-   "quality": "ok",
-   "home": "浦项铁人",
-   "away": "上海海港",
-   "league": "亚冠精英联赛",
-   "time": "17:55",
-   "match_date": "2026-12-01",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 68.0,
    "grade": "B"
   },
   "42": {
@@ -2543,71 +2478,6 @@
    "handicap": -1,
    "double_choice": "主胜+客胜",
    "total_p": 68.0,
-   "grade": "B"
-  },
-  "14": {
-   "mid": "4621525",
-   "n_companies": 50,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    50,
-    0,
-    0
-   ],
-   "close_votes": [
-    50,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 47,
-    "平局": 46,
-    "客胜": 45
-   },
-   "avg_open": [
-    1.163,
-    7.014,
-    11.342
-   ],
-   "avg_close": [
-    1.114,
-    8.46,
-    14.38
-   ],
-   "close_probs": [
-    82.7,
-    10.89,
-    6.41
-   ],
-   "entropy": 0.5746,
-   "dispersion": [
-    2.58,
-    11.55,
-    19.46
-   ],
-   "variance": [
-    0.001,
-    0.955,
-    7.83
-   ],
-   "kelly_max": 1.45,
-   "kelly_over1": 16,
-   "payout_avg": 0.918,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-01 12:22:12",
-   "last_time_ms": 1796098932821,
-   "quality": "ok",
-   "home": "神户胜利船",
-   "away": "纽卡斯尔喷气机",
-   "league": "亚冠精英联赛",
-   "time": "17:55",
-   "match_date": "2026-12-01",
-   "handicap": -2,
-   "double_choice": "主胜+客胜",
-   "total_p": 72.0,
    "grade": "B"
   },
   "32": {
