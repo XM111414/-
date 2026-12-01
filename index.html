@@ -144,6 +144,7 @@ body {
 .cell b.red { color: var(--red); }
 .cell b.amber { color: var(--amber); }
 .cell span { display: block; margin-top: 2px; font-size: 13px; line-height: 1.35; color: var(--muted); white-space: nowrap; }
+.cell span .small-note { font-style: normal; color: var(--amber); font-size: 12px; }
 
 /* ---- 票根 ---- */
 .stub {
@@ -191,7 +192,7 @@ body {
   .cta { transition: none; }
 }
 </style>
-<meta http-equiv="refresh" content="600"></head>
+</head>
 <body>
 <div class="pitch" aria-hidden="true"></div>
 <main class="ticket">
@@ -236,7 +237,7 @@ body {
         <div class="cell"><b>11-30</b><span>比赛日期</span></div>
         <div class="cell"><b>12</b><span>总场次</span></div>
         <div class="cell"><b class="green">5</b><span>命中场次</span></div>
-        <div class="cell"><b class="red">41.7%</b><span>命中率</span></div>
+        <div class="cell"><b class="red">41.7%</b><span>命中率 <i class="small-note">样本少</i></span></div>
       </div>
     </section>
 
