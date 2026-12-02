@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-02",
-  "updated_at": "2026-12-02 19:27:23",
-  "total": 53,
-  "with_micro": 52,
-  "coverage": 98.1,
+  "updated_at": "2026-12-02 21:17:20",
+  "total": 50,
+  "with_micro": 49,
+  "coverage": 98.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -139,71 +139,6 @@
    "double_choice": "主胜+平局",
    "total_p": 65.2,
    "grade": "A"
-  },
-  "56": {
-   "mid": "4621504",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    53,
-    0,
-    0
-   ],
-   "close_votes": [
-    53,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 50,
-    "平局": 45,
-    "客胜": 49
-   },
-   "avg_open": [
-    2.217,
-    3.375,
-    2.862
-   ],
-   "avg_close": [
-    2.096,
-    3.545,
-    3.009
-   ],
-   "close_probs": [
-    43.71,
-    25.84,
-    30.45
-   ],
-   "entropy": 1.0735,
-   "dispersion": [
-    4.6,
-    3.91,
-    6.31
-   ],
-   "variance": [
-    0.009,
-    0.019,
-    0.036
-   ],
-   "kelly_max": 1.04,
-   "kelly_over1": 5,
-   "payout_avg": 0.915,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-02 19:13:32",
-   "last_time_ms": 1796210012276,
-   "quality": "ok",
-   "home": "全北现代",
-   "away": "大阪钢巴",
-   "league": "亚冠精英联赛",
-   "time": "17:55",
-   "match_date": "2026-12-02",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 74.1,
-   "grade": "B"
   },
   "63": {
    "mid": "4568897",
@@ -920,71 +855,6 @@
    "total_p": 67.8,
    "grade": "B"
   },
-  "58": {
-   "mid": "4674383",
-   "n_companies": 51,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    51,
-    0,
-    0
-   ],
-   "close_votes": [
-    51,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 34,
-    "平局": 31,
-    "客胜": 38
-   },
-   "avg_open": [
-    1.763,
-    3.673,
-    3.817
-   ],
-   "avg_close": [
-    1.745,
-    3.696,
-    3.884
-   ],
-   "close_probs": [
-    52.05,
-    24.57,
-    23.38
-   ],
-   "entropy": 1.0246,
-   "dispersion": [
-    2.7,
-    4.31,
-    5.16
-   ],
-   "variance": [
-    0.002,
-    0.025,
-    0.04
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 1,
-   "payout_avg": 0.908,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-02 19:17:52",
-   "last_time_ms": 1796210272699,
-   "quality": "ok",
-   "home": "大邱FC",
-   "away": "华城FC",
-   "league": "K2联赛",
-   "time": "17:55",
-   "match_date": "2026-12-02",
-   "handicap": -1,
-   "double_choice": "客胜+主胜",
-   "total_p": 71.4,
-   "grade": "A"
-  },
   "61": {
    "mid": "4664525",
    "n_companies": 53,
@@ -1637,58 +1507,58 @@
   },
   "65": {
    "mid": "4631027",
-   "n_companies": 45,
+   "n_companies": 49,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    45,
+    49,
     0,
     0
    ],
    "close_votes": [
-    45,
+    49,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 41,
-    "平局": 39,
-    "客胜": 43
+    "主胜": 43,
+    "平局": 42,
+    "客胜": 45
    },
    "avg_open": [
-    1.722,
-    3.406,
-    4.228
+    1.739,
+    3.397,
+    4.154
    ],
    "avg_close": [
-    1.834,
-    3.372,
-    3.738
+    1.835,
+    3.365,
+    3.735
    ],
    "close_probs": [
-    49.15,
-    26.73,
+    49.1,
+    26.78,
     24.12
    ],
-   "entropy": 1.0448,
+   "entropy": 1.0451,
    "dispersion": [
-    2.25,
-    3.96,
-    5.57
+    2.83,
+    4.11,
+    5.77
    ],
    "variance": [
-    0.002,
-    0.018,
-    0.043
+    0.003,
+    0.019,
+    0.047
    ],
-   "kelly_max": 1.04,
-   "kelly_over1": 2,
-   "payout_avg": 0.901,
+   "kelly_max": 1.06,
+   "kelly_over1": 3,
+   "payout_avg": 0.9,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-02 19:04:44",
-   "last_time_ms": 1796209484807,
+   "first_time": "2026-12-02 21:11:46",
+   "last_time_ms": 1796217106943,
    "quality": "ok",
    "home": "OFI克里特",
    "away": "沃洛斯",
@@ -2804,71 +2674,6 @@
    "double_choice": "客胜+主胜",
    "total_p": 75.6,
    "grade": "B"
-  },
-  "57": {
-   "mid": "4674384",
-   "n_companies": 50,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    50,
-    0,
-    0
-   ],
-   "close_votes": [
-    50,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 34,
-    "平局": 39,
-    "客胜": 38
-   },
-   "avg_open": [
-    1.711,
-    3.739,
-    3.982
-   ],
-   "avg_close": [
-    1.71,
-    3.629,
-    4.172
-   ],
-   "close_probs": [
-    53.16,
-    25.05,
-    21.79
-   ],
-   "entropy": 1.0147,
-   "dispersion": [
-    3.03,
-    4.03,
-    6.12
-   ],
-   "variance": [
-    0.003,
-    0.021,
-    0.065
-   ],
-   "kelly_max": 1.08,
-   "kelly_over1": 1,
-   "payout_avg": 0.908,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-02 19:16:24",
-   "last_time_ms": 1796210184881,
-   "quality": "ok",
-   "home": "首尔衣恋",
-   "away": "釜山IPark",
-   "league": "K2联赛",
-   "time": "17:55",
-   "match_date": "2026-12-02",
-   "handicap": -1,
-   "double_choice": "客胜+主胜",
-   "total_p": 68.0,
-   "grade": "A"
   },
   "60": {
    "mid": "4668280",
