@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-03",
-  "updated_at": "2026-12-03 01:12:51",
+  "updated_at": "2026-12-03 11:39:31",
   "total": 7,
   "with_micro": 7,
   "coverage": 100.0,
@@ -12,58 +12,58 @@
  "micro": {
   "115": {
    "mid": "4674213",
-   "n_companies": 50,
+   "n_companies": 53,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    50,
+    53,
     0,
     0
    ],
    "close_votes": [
-    50,
+    53,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 27,
-    "平局": 19,
-    "客胜": 23
+    "主胜": 50,
+    "平局": 26,
+    "客胜": 50
    },
    "avg_open": [
-    2.253,
-    3.238,
-    2.95
+    2.255,
+    3.235,
+    2.942
    ],
    "avg_close": [
-    2.281,
-    3.253,
-    2.921
+    2.392,
+    3.216,
+    2.784
    ],
    "close_probs": [
-    40.29,
-    28.25,
-    31.46
+    38.42,
+    28.57,
+    33.01
    ],
-   "entropy": 1.0872,
+   "entropy": 1.0913,
    "dispersion": [
-    3.16,
-    3.71,
-    3.33
+    4.04,
+    3.57,
+    2.95
    ],
    "variance": [
-    0.005,
-    0.015,
-    0.009
+    0.009,
+    0.013,
+    0.007
    ],
-   "kelly_max": 1.02,
+   "kelly_max": 1.03,
    "kelly_over1": 1,
-   "payout_avg": 0.919,
+   "payout_avg": 0.918,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:08:53",
-   "last_time_ms": 1796231333686,
+   "first_time": "2026-12-03 11:38:11",
+   "last_time_ms": 1796269091347,
    "quality": "ok",
    "home": "蒙特雷",
    "away": "瓜达拉哈拉",
@@ -77,58 +77,58 @@
   },
   "114": {
    "mid": "4665468",
-   "n_companies": 37,
+   "n_companies": 42,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    37,
+    42,
     0,
     0
    ],
    "close_votes": [
-    37,
+    42,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 16,
-    "平局": 19,
-    "客胜": 18
+    "主胜": 28,
+    "平局": 27,
+    "客胜": 30
    },
    "avg_open": [
     1.064,
-    9.958,
-    21.335
+    9.877,
+    20.795
    ],
    "avg_close": [
-    1.066,
-    9.927,
-    20.684
+    1.067,
+    9.913,
+    19.689
    ],
    "close_probs": [
-    86.29,
-    9.27,
-    4.45
+    86.07,
+    9.26,
+    4.66
    ],
-   "entropy": 0.4861,
+   "entropy": 0.4925,
    "dispersion": [
-    1.64,
-    9.25,
-    17.87
+    1.61,
+    9.96,
+    18.39
    ],
    "variance": [
     0.0,
-    0.842,
-    13.669
+    0.975,
+    13.115
    ],
-   "kelly_max": 1.37,
-   "kelly_over1": 15,
-   "payout_avg": 0.918,
+   "kelly_max": 1.44,
+   "kelly_over1": 17,
+   "payout_avg": 0.916,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:09:20",
-   "last_time_ms": 1796231360971,
+   "first_time": "2026-12-03 11:36:29",
+   "last_time_ms": 1796268989421,
    "quality": "ok",
    "home": "阿贾克斯",
    "away": "邓伯什",
@@ -142,58 +142,58 @@
   },
   "112": {
    "mid": "4558573",
-   "n_companies": 55,
+   "n_companies": 56,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    55,
+    56,
     0,
     0
    ],
    "close_votes": [
-    55,
+    56,
     0,
     0
    ],
    "flip": false,
    "moved": {
     "主胜": 53,
-    "平局": 45,
-    "客胜": 53
+    "平局": 32,
+    "客胜": 54
    },
    "avg_open": [
-    1.838,
-    3.679,
-    3.953
+    1.836,
+    3.68,
+    3.966
    ],
    "avg_close": [
-    1.735,
-    3.747,
-    4.546
+    1.739,
+    3.712,
+    4.66
    ],
    "close_probs": [
-    54.21,
-    25.1,
-    20.69
+    54.3,
+    25.44,
+    20.26
    ],
-   "entropy": 1.0049,
+   "entropy": 1.0033,
    "dispersion": [
-    2.26,
-    3.52,
-    5.57
+    2.33,
+    3.72,
+    4.66
    ],
    "variance": [
     0.002,
-    0.017,
-    0.064
+    0.019,
+    0.047
    ],
-   "kelly_max": 1.06,
-   "kelly_over1": 4,
-   "payout_avg": 0.941,
+   "kelly_max": 1.04,
+   "kelly_over1": 6,
+   "payout_avg": 0.944,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:09:47",
-   "last_time_ms": 1796231387524,
+   "first_time": "2026-12-03 11:36:01",
+   "last_time_ms": 1796268961765,
    "quality": "ok",
    "home": "托特纳姆热刺",
    "away": "富勒姆",
@@ -207,58 +207,58 @@
   },
   "110": {
    "mid": "4630997",
-   "n_companies": 30,
+   "n_companies": 40,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    30,
+    40,
     0,
     0
    ],
    "close_votes": [
-    30,
-    0,
+    39,
+    1,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 23,
-    "平局": 24,
-    "客胜": 24
+    "主胜": 36,
+    "平局": 33,
+    "客胜": 35
    },
    "avg_open": [
-    2.056,
-    3.145,
-    3.197
+    2.107,
+    3.01,
+    3.24
    ],
    "avg_close": [
-    1.951,
-    3.149,
-    3.544
+    2.264,
+    2.762,
+    3.238
    ],
    "close_probs": [
-    46.08,
-    28.55,
-    25.37
+    39.7,
+    32.54,
+    27.76
    ],
-   "entropy": 1.0629,
+   "entropy": 1.0878,
    "dispersion": [
-    7.04,
-    7.43,
-    6.12
+    6.71,
+    8.47,
+    6.25
    ],
    "variance": [
-    0.019,
+    0.023,
     0.055,
-    0.047
+    0.041
    ],
-   "kelly_max": 1.08,
-   "kelly_over1": 2,
+   "kelly_max": 1.11,
+   "kelly_over1": 7,
    "payout_avg": 0.895,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:10:13",
-   "last_time_ms": 1796231413824,
+   "first_time": "2026-12-03 11:36:54",
+   "last_time_ms": 1796269014011,
    "quality": "ok",
    "home": "CS克拉约瓦大学",
    "away": "布加勒斯特迪纳摩",
@@ -287,9 +287,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 27,
-    "平局": 18,
-    "客胜": 24
+    "主胜": 31,
+    "平局": 24,
+    "客胜": 23
    },
    "avg_open": [
     2.386,
@@ -297,33 +297,33 @@
     2.63
    ],
    "avg_close": [
-    2.451,
-    3.397,
-    2.593
+    2.465,
+    3.385,
+    2.596
    ],
    "close_probs": [
-    37.5,
-    27.06,
-    35.45
+    37.34,
+    27.19,
+    35.46
    ],
-   "entropy": 1.0891,
+   "entropy": 1.0896,
    "dispersion": [
-    3.26,
-    2.47,
-    2.73
+    3.42,
+    2.51,
+    2.68
    ],
    "variance": [
-    0.006,
+    0.007,
     0.007,
     0.005
    ],
-   "kelly_max": 1.02,
+   "kelly_max": 1.01,
    "kelly_over1": 1,
-   "payout_avg": 0.919,
+   "payout_avg": 0.921,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:10:41",
-   "last_time_ms": 1796231441752,
+   "first_time": "2026-12-03 11:35:35",
+   "last_time_ms": 1796268935464,
    "quality": "ok",
    "home": "瓦尔贝里",
    "away": "厄尔格里特",
@@ -352,9 +352,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 41,
-    "平局": 46,
-    "客胜": 51
+    "主胜": 44,
+    "平局": 49,
+    "客胜": 52
    },
    "avg_open": [
     1.315,
@@ -362,33 +362,33 @@
     7.809
    ],
    "avg_close": [
-    1.295,
-    5.404,
-    8.548
+    1.294,
+    5.486,
+    8.689
    ],
    "close_probs": [
-    71.88,
-    17.23,
-    10.89
+    72.21,
+    17.03,
+    10.75
    ],
-   "entropy": 0.7817,
+   "entropy": 0.7764,
    "dispersion": [
-    2.14,
-    6.08,
-    7.09
+    2.46,
+    5.74,
+    7.25
    ],
    "variance": [
     0.001,
-    0.108,
-    0.367
+    0.099,
+    0.397
    ],
-   "kelly_max": 1.09,
-   "kelly_over1": 9,
-   "payout_avg": 0.931,
+   "kelly_max": 1.13,
+   "kelly_over1": 12,
+   "payout_avg": 0.933,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:11:07",
-   "last_time_ms": 1796231467888,
+   "first_time": "2026-12-03 11:37:47",
+   "last_time_ms": 1796269067148,
    "quality": "ok",
    "home": "尤文图斯",
    "away": "萨索洛",
@@ -402,58 +402,58 @@
   },
   "111": {
    "mid": "4672909",
-   "n_companies": 50,
+   "n_companies": 52,
    "open_fav": "客胜",
    "close_fav": "客胜",
    "open_votes": [
     0,
     0,
-    50
+    52
    ],
    "close_votes": [
     0,
     0,
-    50
+    52
    ],
    "flip": false,
    "moved": {
-    "主胜": 41,
-    "平局": 37,
-    "客胜": 38
+    "主胜": 37,
+    "平局": 32,
+    "客胜": 36
    },
    "avg_open": [
-    4.332,
-    3.98,
+    4.322,
+    3.972,
     1.606
    ],
    "avg_close": [
-    4.303,
-    3.927,
-    1.625
+    4.319,
+    3.965,
+    1.624
    ],
    "close_probs": [
-    21.08,
-    23.1,
-    55.82
+    21.06,
+    22.94,
+    56.0
    ],
-   "entropy": 0.9921,
+   "entropy": 0.9905,
    "dispersion": [
-    4.71,
-    4.13,
-    2.57
+    4.68,
+    3.74,
+    2.73
    ],
    "variance": [
     0.041,
-    0.026,
+    0.022,
     0.002
    ],
    "kelly_max": 1.01,
-   "kelly_over1": 1,
-   "payout_avg": 0.906,
+   "kelly_over1": 2,
+   "payout_avg": 0.91,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-03 01:11:32",
-   "last_time_ms": 1796231492993,
+   "first_time": "2026-12-03 11:37:20",
+   "last_time_ms": 1796269040548,
    "quality": "ok",
    "home": "灵比",
    "away": "北西兰",
