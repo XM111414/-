@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-05",
-  "updated_at": "2026-12-05 17:13:45",
+  "updated_at": "2026-12-05 19:17:12",
   "total": 120,
   "with_micro": 120,
   "coverage": 100.0,
@@ -4952,58 +4952,58 @@
   },
   "135": {
    "mid": "4568986",
-   "n_companies": 37,
+   "n_companies": 46,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    37,
+    46,
     0,
     0
    ],
    "close_votes": [
-    37,
+    46,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 21,
-    "平局": 17,
-    "客胜": 18
+    "主胜": 33,
+    "平局": 23,
+    "客胜": 29
    },
    "avg_open": [
-    1.426,
-    4.415,
-    5.917
+    1.428,
+    4.418,
+    5.902
    ],
    "avg_close": [
-    1.437,
-    4.467,
-    5.935
+    1.456,
+    4.423,
+    5.661
    ],
    "close_probs": [
-    63.95,
-    20.57,
-    15.48
+    63.04,
+    20.75,
+    16.21
    ],
-   "entropy": 0.9,
+   "entropy": 0.9122,
    "dispersion": [
-    1.72,
-    3.57,
-    5.74
+    2.32,
+    3.73,
+    5.96
    ],
    "variance": [
     0.001,
-    0.025,
-    0.116
+    0.027,
+    0.114
    ],
-   "kelly_max": 1.05,
-   "kelly_over1": 3,
-   "payout_avg": 0.918,
+   "kelly_max": 1.02,
+   "kelly_over1": 4,
+   "payout_avg": 0.917,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-05 17:05:06",
-   "last_time_ms": 1796461506667,
+   "first_time": "2026-12-05 19:05:45",
+   "last_time_ms": 1796468745089,
    "quality": "ok",
    "home": "布拉格斯巴达",
    "away": "姆拉达博莱斯拉夫",
