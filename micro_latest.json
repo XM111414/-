@@ -1,9 +1,9 @@
 {
  "meta": {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11 21:11:07",
-  "total": 39,
-  "with_micro": 38,
+  "updated_at": "2026-12-11 23:07:44",
+  "total": 38,
+  "with_micro": 37,
   "coverage": 97.4,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
@@ -337,58 +337,58 @@
   },
   "7": {
    "mid": "4568131",
-   "n_companies": 50,
+   "n_companies": 51,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    50,
+    51,
     0,
     0
    ],
    "close_votes": [
-    50,
+    51,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 33,
-    "平局": 30,
-    "客胜": 27
+    "主胜": 43,
+    "平局": 44,
+    "客胜": 45
    },
    "avg_open": [
     1.384,
-    4.756,
-    5.834
+    4.753,
+    5.839
    ],
    "avg_close": [
-    1.391,
-    4.752,
-    5.881
+    1.366,
+    4.976,
+    6.165
    ],
    "close_probs": [
-    65.39,
-    19.14,
-    15.47
+    66.84,
+    18.35,
+    14.81
    ],
-   "entropy": 0.8829,
+   "entropy": 0.8632,
    "dispersion": [
-    1.79,
-    4.67,
-    5.71
+    2.54,
+    6.23,
+    10.0
    ],
    "variance": [
     0.001,
-    0.049,
-    0.113
+    0.096,
+    0.38
    ],
-   "kelly_max": 1.04,
-   "kelly_over1": 6,
-   "payout_avg": 0.909,
+   "kelly_max": 1.19,
+   "kelly_over1": 9,
+   "payout_avg": 0.911,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-11 12:29:27",
-   "last_time_ms": 1796963367484,
+   "first_time": "2026-12-11 23:04:17",
+   "last_time_ms": 1797001457128,
    "quality": "ok",
    "home": "阿姆施泰滕",
    "away": "卡普芬贝格",
@@ -918,71 +918,6 @@
    "handicap": 0,
    "double_choice": "主胜+客胜",
    "total_p": 72.7,
-   "grade": "B"
-  },
-  "2": {
-   "mid": "4590421",
-   "n_companies": 46,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    46
-   ],
-   "close_votes": [
-    0,
-    0,
-    46
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 31,
-    "平局": 41,
-    "客胜": 41
-   },
-   "avg_open": [
-    3.096,
-    3.572,
-    2.07
-   ],
-   "avg_close": [
-    3.039,
-    3.5,
-    2.169
-   ],
-   "close_probs": [
-    30.59,
-    26.56,
-    42.86
-   ],
-   "entropy": 1.0776,
-   "dispersion": [
-    3.15,
-    3.71,
-    2.92
-   ],
-   "variance": [
-    0.009,
-    0.017,
-    0.004
-   ],
-   "kelly_max": 1.01,
-   "kelly_over1": 3,
-   "payout_avg": 0.928,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-11 19:14:15",
-   "last_time_ms": 1796987655361,
-   "quality": "ok",
-   "home": "珀斯光荣",
-   "away": "墨尔本城",
-   "league": "澳超",
-   "time": "18:40",
-   "match_date": "2026-12-11",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 69.7,
    "grade": "B"
   },
   "9": {
@@ -1523,7 +1458,7 @@
    "flip": false,
    "moved": {
     "主胜": 53,
-    "平局": 53,
+    "平局": 52,
     "客胜": 53
    },
    "avg_open": [
@@ -1532,33 +1467,33 @@
     3.785
    ],
    "avg_close": [
-    1.917,
-    4.015,
-    3.106
+    1.927,
+    4.009,
+    3.084
    ],
    "close_probs": [
-    47.74,
-    22.79,
-    29.47
+    47.49,
+    22.83,
+    29.68
    ],
-   "entropy": 1.0501,
+   "entropy": 1.0514,
    "dispersion": [
-    3.99,
-    4.8,
-    5.52
+    4.09,
+    4.84,
+    5.45
    ],
    "variance": [
     0.006,
-    0.037,
-    0.029
+    0.038,
+    0.028
    ],
-   "kelly_max": 1.18,
-   "kelly_over1": 2,
+   "kelly_max": 1.19,
+   "kelly_over1": 1,
    "payout_avg": 0.914,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-11 21:06:03",
-   "last_time_ms": 1796994363633,
+   "first_time": "2026-12-11 23:04:45",
+   "last_time_ms": 1797001485283,
    "quality": "ok",
    "home": "埃门",
    "away": "PSV埃因霍温青年",
