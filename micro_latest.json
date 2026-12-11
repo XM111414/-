@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-11",
-  "updated_at": "2026-12-11 19:23:56",
-  "total": 40,
-  "with_micro": 39,
-  "coverage": 97.5,
+  "updated_at": "2026-12-11 21:11:07",
+  "total": 39,
+  "with_micro": 38,
+  "coverage": 97.4,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -269,71 +269,6 @@
    "double_choice": "主胜+客胜",
    "total_p": 56.0,
    "grade": "A"
-  },
-  "1": {
-   "mid": "4590437",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    54,
-    0,
-    0
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 49,
-    "平局": 42,
-    "客胜": 54
-   },
-   "avg_open": [
-    2.205,
-    3.746,
-    2.742
-   ],
-   "avg_close": [
-    2.19,
-    3.744,
-    2.862
-   ],
-   "close_probs": [
-    42.55,
-    24.89,
-    32.56
-   ],
-   "entropy": 1.0751,
-   "dispersion": [
-    5.87,
-    4.28,
-    8.02
-   ],
-   "variance": [
-    0.017,
-    0.026,
-    0.053
-   ],
-   "kelly_max": 1.07,
-   "kelly_over1": 17,
-   "payout_avg": 0.929,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-11 19:14:38",
-   "last_time_ms": 1796987678310,
-   "quality": "ok",
-   "home": "阿德莱德联",
-   "away": "麦克阿瑟",
-   "league": "澳超",
-   "time": "16:35",
-   "match_date": "2026-12-11",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 73.1,
-   "grade": "B"
   },
   "27": {
    "mid": "4556845",
@@ -1588,7 +1523,7 @@
    "flip": false,
    "moved": {
     "主胜": 53,
-    "平局": 50,
+    "平局": 53,
     "客胜": 53
    },
    "avg_open": [
@@ -1597,33 +1532,33 @@
     3.785
    ],
    "avg_close": [
-    1.909,
-    4.011,
-    3.114
+    1.917,
+    4.015,
+    3.106
    ],
    "close_probs": [
-    47.87,
-    22.78,
-    29.35
+    47.74,
+    22.79,
+    29.47
    ],
-   "entropy": 1.0494,
+   "entropy": 1.0501,
    "dispersion": [
-    3.63,
-    4.84,
-    5.46
+    3.99,
+    4.8,
+    5.52
    ],
    "variance": [
-    0.005,
-    0.038,
+    0.006,
+    0.037,
     0.029
    ],
-   "kelly_max": 1.17,
+   "kelly_max": 1.18,
    "kelly_over1": 2,
-   "payout_avg": 0.912,
+   "payout_avg": 0.914,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-11 19:05:37",
-   "last_time_ms": 1796987137350,
+   "first_time": "2026-12-11 21:06:03",
+   "last_time_ms": 1796994363633,
    "quality": "ok",
    "home": "埃门",
    "away": "PSV埃因霍温青年",
@@ -2415,71 +2350,6 @@
    "total_p": 72.0,
    "grade": "B"
   },
-  "40": {
-   "mid": "4590422",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    53,
-    0,
-    0
-   ],
-   "close_votes": [
-    53,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 37,
-    "平局": 24,
-    "客胜": 35
-   },
-   "avg_open": [
-    2.338,
-    3.364,
-    2.778
-   ],
-   "avg_close": [
-    2.396,
-    3.349,
-    2.764
-   ],
-   "close_probs": [
-    38.73,
-    27.71,
-    33.57
-   ],
-   "entropy": 1.0894,
-   "dispersion": [
-    3.03,
-    3.85,
-    2.93
-   ],
-   "variance": [
-    0.005,
-    0.017,
-    0.007
-   ],
-   "kelly_max": 1.01,
-   "kelly_over1": 1,
-   "payout_avg": 0.927,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-11 19:16:11",
-   "last_time_ms": 1796987771520,
-   "quality": "ok",
-   "home": "奥克兰FC",
-   "away": "悉尼FC",
-   "league": "澳超",
-   "time": "11:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "平局+主胜",
-   "total_p": 69.0,
-   "grade": "B"
-  },
   "6": {
    "mid": "4568126",
    "n_companies": 50,
@@ -2544,6 +2414,71 @@
    "double_choice": "主胜+平局",
    "total_p": 68.0,
    "grade": "A"
+  },
+  "40": {
+   "mid": "4590422",
+   "n_companies": 53,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    53,
+    0,
+    0
+   ],
+   "close_votes": [
+    53,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 37,
+    "平局": 24,
+    "客胜": 35
+   },
+   "avg_open": [
+    2.338,
+    3.364,
+    2.778
+   ],
+   "avg_close": [
+    2.396,
+    3.349,
+    2.764
+   ],
+   "close_probs": [
+    38.73,
+    27.71,
+    33.57
+   ],
+   "entropy": 1.0894,
+   "dispersion": [
+    3.03,
+    3.85,
+    2.93
+   ],
+   "variance": [
+    0.005,
+    0.017,
+    0.007
+   ],
+   "kelly_max": 1.01,
+   "kelly_over1": 1,
+   "payout_avg": 0.927,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-11 19:16:11",
+   "last_time_ms": 1796987771520,
+   "quality": "ok",
+   "home": "奥克兰FC",
+   "away": "悉尼FC",
+   "league": "澳超",
+   "time": "11:55",
+   "match_date": "2026-12-12",
+   "handicap": 0,
+   "double_choice": "平局+主胜",
+   "total_p": 69.0,
+   "grade": "B"
   }
  }
 }
