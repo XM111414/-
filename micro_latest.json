@@ -1,9 +1,9 @@
 {
  "meta": {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12 19:13:35",
-  "total": 119,
-  "with_micro": 118,
+  "updated_at": "2026-12-12 21:18:48",
+  "total": 118,
+  "with_micro": 117,
   "coverage": 99.2,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
@@ -5862,58 +5862,58 @@
   },
   "169": {
    "mid": "4677200",
-   "n_companies": 44,
+   "n_companies": 46,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    44,
+    46,
     0,
     0
    ],
    "close_votes": [
-    44,
+    46,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 15,
-    "平局": 15,
+    "主胜": 20,
+    "平局": 22,
     "客胜": 15
    },
    "avg_open": [
     1.537,
-    4.214,
-    5.058
+    4.211,
+    5.062
    ],
    "avg_close": [
-    1.538,
-    4.255,
-    5.122
+    1.543,
+    4.227,
+    5.14
    ],
    "close_probs": [
-    60.18,
-    21.75,
-    18.07
+    60.05,
+    21.92,
+    18.03
    ],
-   "entropy": 0.9466,
+   "entropy": 0.9478,
    "dispersion": [
-    2.23,
-    4.73,
-    4.75
+    2.32,
+    3.93,
+    4.9
    ],
    "variance": [
     0.001,
-    0.041,
-    0.059
+    0.028,
+    0.063
    ],
    "kelly_max": 1.05,
-   "kelly_over1": 4,
+   "kelly_over1": 3,
    "payout_avg": 0.926,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-12 18:57:49",
-   "last_time_ms": 1797073069541,
+   "first_time": "2026-12-12 21:05:15",
+   "last_time_ms": 1797080715781,
    "quality": "ok",
    "home": "温哥华白浪",
    "away": "圣路易斯城",
@@ -7290,71 +7290,6 @@
    "total_p": 70.3,
    "grade": "B"
   },
-  "53": {
-   "mid": "4590384",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    54,
-    0,
-    0
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 53,
-    "平局": 49,
-    "客胜": 53
-   },
-   "avg_open": [
-    1.756,
-    4.013,
-    3.777
-   ],
-   "avg_close": [
-    1.986,
-    3.828,
-    3.209
-   ],
-   "close_probs": [
-    46.78,
-    24.27,
-    28.95
-   ],
-   "entropy": 1.0579,
-   "dispersion": [
-    3.95,
-    3.45,
-    4.36
-   ],
-   "variance": [
-    0.006,
-    0.017,
-    0.02
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 2,
-   "payout_avg": 0.928,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 11:39:29",
-   "last_time_ms": 1797046769540,
-   "quality": "ok",
-   "home": "墨尔本胜利",
-   "away": "纽卡斯尔喷气机",
-   "league": "澳超",
-   "time": "16:35",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 68.0,
-   "grade": "B"
-  },
   "135": {
    "mid": "4559403",
    "n_companies": 52,
@@ -7485,6 +7420,71 @@
    "total_p": 72.4,
    "grade": "A"
   },
+  "140": {
+   "mid": "4568988",
+   "n_companies": 20,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    20,
+    0,
+    0
+   ],
+   "close_votes": [
+    20,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 6,
+    "平局": 6,
+    "客胜": 4
+   },
+   "avg_open": [
+    1.879,
+    3.397,
+    3.87
+   ],
+   "avg_close": [
+    1.885,
+    3.383,
+    3.868
+   ],
+   "close_probs": [
+    48.91,
+    27.25,
+    23.84
+   ],
+   "entropy": 1.0459,
+   "dispersion": [
+    3.25,
+    2.7,
+    7.25
+   ],
+   "variance": [
+    0.004,
+    0.008,
+    0.079
+   ],
+   "kelly_max": 1.05,
+   "kelly_over1": 2,
+   "payout_avg": 0.921,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-12 21:05:15",
+   "last_time_ms": 1797080715386,
+   "quality": "ok",
+   "home": "赫拉德茨克拉洛韦",
+   "away": "布尔诺兵工厂",
+   "league": "捷克甲",
+   "time": "00:55",
+   "match_date": "2026-12-12",
+   "handicap": 0,
+   "double_choice": "客胜+主胜",
+   "total_p": 72.0,
+   "grade": "A"
+  },
   "170": {
    "mid": "4555336",
    "n_companies": 49,
@@ -7613,71 +7613,6 @@
    "handicap": 0,
    "double_choice": "客胜+主胜",
    "total_p": 71.7,
-   "grade": "A"
-  },
-  "140": {
-   "mid": "4568988",
-   "n_companies": 12,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    12,
-    0,
-    0
-   ],
-   "close_votes": [
-    12,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 2,
-    "平局": 2,
-    "客胜": 1
-   },
-   "avg_open": [
-    1.89,
-    3.408,
-    3.771
-   ],
-   "avg_close": [
-    1.896,
-    3.398,
-    3.768
-   ],
-   "close_probs": [
-    48.52,
-    27.07,
-    24.41
-   ],
-   "entropy": 1.0489,
-   "dispersion": [
-    2.42,
-    2.27,
-    7.05
-   ],
-   "variance": [
-    0.002,
-    0.006,
-    0.071
-   ],
-   "kelly_max": 1.06,
-   "kelly_over1": 2,
-   "payout_avg": 0.919,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 18:57:49",
-   "last_time_ms": 1797073069457,
-   "quality": "ok",
-   "home": "赫拉德茨克拉洛韦",
-   "away": "布尔诺兵工厂",
-   "league": "捷克甲",
-   "time": "00:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 72.0,
    "grade": "A"
   }
  }
