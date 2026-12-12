@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12 17:14:06",
-  "total": 122,
-  "with_micro": 120,
-  "coverage": 98.4,
+  "updated_at": "2026-12-12 19:13:35",
+  "total": 119,
+  "with_micro": 118,
+  "coverage": 99.2,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -2870,71 +2870,6 @@
    "total_p": 68.0,
    "grade": "B"
   },
-  "51": {
-   "mid": "4555767",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    53,
-    0,
-    0
-   ],
-   "close_votes": [
-    53,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 46,
-    "平局": 38,
-    "客胜": 46
-   },
-   "avg_open": [
-    1.855,
-    3.342,
-    3.752
-   ],
-   "avg_close": [
-    1.837,
-    3.419,
-    3.876
-   ],
-   "close_probs": [
-    49.72,
-    26.71,
-    23.56
-   ],
-   "entropy": 1.0407,
-   "dispersion": [
-    3.06,
-    3.65,
-    5.3
-   ],
-   "variance": [
-    0.003,
-    0.016,
-    0.042
-   ],
-   "kelly_max": 1.04,
-   "kelly_over1": 4,
-   "payout_avg": 0.912,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 12:05:07",
-   "last_time_ms": 1797048307547,
-   "quality": "ok",
-   "home": "磐城",
-   "away": "德岛漩涡",
-   "league": "J2联赛",
-   "time": "13:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 72.8,
-   "grade": "A"
-  },
   "168": {
    "mid": "4677199",
    "n_companies": 52,
@@ -3649,71 +3584,6 @@
    "double_choice": "主胜+客胜",
    "total_p": 72.4,
    "grade": "B"
-  },
-  "52": {
-   "mid": "4555283",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    54,
-    0,
-    0
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 51,
-    "平局": 46,
-    "客胜": 48
-   },
-   "avg_open": [
-    1.673,
-    3.645,
-    4.554
-   ],
-   "avg_close": [
-    1.812,
-    3.538,
-    4.101
-   ],
-   "close_probs": [
-    51.18,
-    26.21,
-    22.61
-   ],
-   "entropy": 1.03,
-   "dispersion": [
-    3.52,
-    4.23,
-    5.31
-   ],
-   "variance": [
-    0.004,
-    0.022,
-    0.047
-   ],
-   "kelly_max": 1.06,
-   "kelly_over1": 6,
-   "payout_avg": 0.926,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 11:45:25",
-   "last_time_ms": 1797047125017,
-   "quality": "ok",
-   "home": "大阪钢巴",
-   "away": "东京绿茵",
-   "league": "J1联赛",
-   "time": "14:55",
-   "match_date": "2026-12-12",
-   "handicap": -1,
-   "double_choice": "客胜+平局",
-   "total_p": 72.7,
-   "grade": "A"
   },
   "77": {
    "mid": "4577967",
@@ -5992,58 +5862,58 @@
   },
   "169": {
    "mid": "4677200",
-   "n_companies": 29,
+   "n_companies": 44,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    29,
+    44,
     0,
     0
    ],
    "close_votes": [
-    29,
+    44,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 16,
+    "主胜": 15,
     "平局": 15,
     "客胜": 15
    },
    "avg_open": [
-    1.542,
-    4.221,
-    5.034
+    1.537,
+    4.214,
+    5.058
    ],
    "avg_close": [
-    1.543,
-    4.287,
-    5.132
+    1.538,
+    4.255,
+    5.122
    ],
    "close_probs": [
-    60.22,
-    21.67,
-    18.11
+    60.18,
+    21.75,
+    18.07
    ],
-   "entropy": 0.9462,
+   "entropy": 0.9466,
    "dispersion": [
-    2.04,
-    4.72,
-    4.63
+    2.23,
+    4.73,
+    4.75
    ],
    "variance": [
     0.001,
     0.041,
-    0.056
+    0.059
    ],
    "kelly_max": 1.05,
-   "kelly_over1": 3,
-   "payout_avg": 0.929,
+   "kelly_over1": 4,
+   "payout_avg": 0.926,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-12 17:05:27",
-   "last_time_ms": 1797066327555,
+   "first_time": "2026-12-12 18:57:49",
+   "last_time_ms": 1797073069541,
    "quality": "ok",
    "home": "温哥华白浪",
    "away": "圣路易斯城",
@@ -6834,71 +6704,6 @@
    "double_choice": "主胜+客胜",
    "total_p": 68.0,
    "grade": "A"
-  },
-  "50": {
-   "mid": "4590439",
-   "n_companies": 55,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    55
-   ],
-   "close_votes": [
-    0,
-    0,
-    55
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 45,
-    "平局": 35,
-    "客胜": 45
-   },
-   "avg_open": [
-    3.252,
-    3.578,
-    2.004
-   ],
-   "avg_close": [
-    3.246,
-    3.579,
-    2.048
-   ],
-   "close_probs": [
-    28.64,
-    25.97,
-    45.39
-   ],
-   "entropy": 1.0668,
-   "dispersion": [
-    3.72,
-    3.91,
-    2.5
-   ],
-   "variance": [
-    0.015,
-    0.02,
-    0.003
-   ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.929,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 12:12:25",
-   "last_time_ms": 1797048745225,
-   "quality": "ok",
-   "home": "中央海岸水手",
-   "away": "布里斯班狮吼",
-   "league": "澳超",
-   "time": "13:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "主胜+平局",
-   "total_p": 68.7,
-   "grade": "B"
   },
   "73": {
    "mid": "4594757",
@@ -7808,6 +7613,71 @@
    "handicap": 0,
    "double_choice": "客胜+主胜",
    "total_p": 71.7,
+   "grade": "A"
+  },
+  "140": {
+   "mid": "4568988",
+   "n_companies": 12,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    12,
+    0,
+    0
+   ],
+   "close_votes": [
+    12,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 2,
+    "平局": 2,
+    "客胜": 1
+   },
+   "avg_open": [
+    1.89,
+    3.408,
+    3.771
+   ],
+   "avg_close": [
+    1.896,
+    3.398,
+    3.768
+   ],
+   "close_probs": [
+    48.52,
+    27.07,
+    24.41
+   ],
+   "entropy": 1.0489,
+   "dispersion": [
+    2.42,
+    2.27,
+    7.05
+   ],
+   "variance": [
+    0.002,
+    0.006,
+    0.071
+   ],
+   "kelly_max": 1.06,
+   "kelly_over1": 2,
+   "payout_avg": 0.919,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-12 18:57:49",
+   "last_time_ms": 1797073069457,
+   "quality": "ok",
+   "home": "赫拉德茨克拉洛韦",
+   "away": "布尔诺兵工厂",
+   "league": "捷克甲",
+   "time": "00:55",
+   "match_date": "2026-12-12",
+   "handicap": 0,
+   "double_choice": "客胜+主胜",
+   "total_p": 72.0,
    "grade": "A"
   }
  }
