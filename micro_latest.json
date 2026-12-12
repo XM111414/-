@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-12",
-  "updated_at": "2026-12-12 21:18:48",
-  "total": 118,
-  "with_micro": 117,
-  "coverage": 99.2,
+  "updated_at": "2026-12-12 23:16:07",
+  "total": 114,
+  "with_micro": 113,
+  "coverage": 99.1,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -3130,71 +3130,6 @@
    "total_p": 70.0,
    "grade": "B"
   },
-  "54": {
-   "mid": "4577964",
-   "n_companies": 39,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    39
-   ],
-   "close_votes": [
-    0,
-    0,
-    39
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 32,
-    "平局": 26,
-    "客胜": 35
-   },
-   "avg_open": [
-    3.339,
-    3.228,
-    2.019
-   ],
-   "avg_close": [
-    3.224,
-    3.275,
-    2.071
-   ],
-   "close_probs": [
-    28.24,
-    27.8,
-    43.96
-   ],
-   "entropy": 1.0743,
-   "dispersion": [
-    4.64,
-    3.44,
-    2.53
-   ],
-   "variance": [
-    0.022,
-    0.013,
-    0.003
-   ],
-   "kelly_max": 1.01,
-   "kelly_over1": 1,
-   "payout_avg": 0.91,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 12:11:07",
-   "last_time_ms": 1797048667072,
-   "quality": "ok",
-   "home": "CD费伦斯",
-   "away": "莱里亚",
-   "league": "葡甲",
-   "time": "18:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 68.0,
-   "grade": "B"
-  },
   "153": {
    "mid": "4553264",
    "n_companies": 48,
@@ -4820,71 +4755,6 @@
    "total_p": 72.0,
    "grade": "B"
   },
-  "57": {
-   "mid": "4566654",
-   "n_companies": 52,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    52,
-    0,
-    0
-   ],
-   "close_votes": [
-    52,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 39,
-    "平局": 35,
-    "客胜": 44
-   },
-   "avg_open": [
-    2.021,
-    3.705,
-    3.128
-   ],
-   "avg_close": [
-    2.004,
-    3.67,
-    3.292
-   ],
-   "close_probs": [
-    46.41,
-    25.34,
-    28.25
-   ],
-   "entropy": 1.0612,
-   "dispersion": [
-    2.41,
-    3.48,
-    3.81
-   ],
-   "variance": [
-    0.002,
-    0.016,
-    0.016
-   ],
-   "kelly_max": 1.02,
-   "kelly_over1": 2,
-   "payout_avg": 0.929,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 12:06:44",
-   "last_time_ms": 1797048404693,
-   "quality": "ok",
-   "home": "不伦瑞克",
-   "away": "卡尔斯鲁厄",
-   "league": "德乙",
-   "time": "19:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 68.0,
-   "grade": "B"
-  },
   "144": {
    "mid": "4565669",
    "n_companies": 54,
@@ -5598,71 +5468,6 @@
    "handicap": -1,
    "double_choice": "客胜+主胜",
    "total_p": 68.0,
-   "grade": "B"
-  },
-  "56": {
-   "mid": "4566679",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    50,
-    0,
-    4
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 35,
-    "平局": 36,
-    "客胜": 50
-   },
-   "avg_open": [
-    2.469,
-    3.509,
-    2.527
-   ],
-   "avg_close": [
-    2.435,
-    3.473,
-    2.658
-   ],
-   "close_probs": [
-    38.21,
-    26.79,
-    35.0
-   ],
-   "entropy": 1.0879,
-   "dispersion": [
-    2.48,
-    3.38,
-    3.42
-   ],
-   "variance": [
-    0.004,
-    0.014,
-    0.008
-   ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.93,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 12:01:21",
-   "last_time_ms": 1797048081661,
-   "quality": "ok",
-   "home": "基尔",
-   "away": "汉诺威96",
-   "league": "德乙",
-   "time": "19:55",
-   "match_date": "2026-12-12",
-   "handicap": 0,
-   "double_choice": "主胜+平局",
-   "total_p": 70.0,
    "grade": "B"
   },
   "75": {
@@ -6965,71 +6770,6 @@
    "total_p": 71.5,
    "grade": "A"
   },
-  "55": {
-   "mid": "4566674",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    54,
-    0,
-    0
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 51,
-    "平局": 54,
-    "客胜": 53
-   },
-   "avg_open": [
-    1.401,
-    4.852,
-    6.125
-   ],
-   "avg_close": [
-    1.313,
-    5.483,
-    7.7
-   ],
-   "close_probs": [
-    70.92,
-    16.98,
-    12.09
-   ],
-   "entropy": 0.8003,
-   "dispersion": [
-    2.24,
-    5.2,
-    7.11
-   ],
-   "variance": [
-    0.001,
-    0.081,
-    0.3
-   ],
-   "kelly_max": 1.09,
-   "kelly_over1": 9,
-   "payout_avg": 0.93,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-12 11:58:36",
-   "last_time_ms": 1797047916973,
-   "quality": "ok",
-   "home": "柏林赫塔",
-   "away": "达姆施塔特",
-   "league": "德乙",
-   "time": "19:55",
-   "match_date": "2026-12-12",
-   "handicap": -2,
-   "double_choice": "客胜+主胜",
-   "total_p": 72.0,
-   "grade": "B"
-  },
   "158": {
    "mid": "4549219",
    "n_companies": 55,
@@ -7422,58 +7162,58 @@
   },
   "140": {
    "mid": "4568988",
-   "n_companies": 20,
+   "n_companies": 38,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    20,
+    38,
     0,
     0
    ],
    "close_votes": [
-    20,
+    38,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 6,
-    "平局": 6,
-    "客胜": 4
+    "主胜": 16,
+    "平局": 13,
+    "客胜": 11
    },
    "avg_open": [
-    1.879,
-    3.397,
-    3.87
+    1.885,
+    3.367,
+    3.866
    ],
    "avg_close": [
-    1.885,
-    3.383,
-    3.868
+    1.894,
+    3.333,
+    3.864
    ],
    "close_probs": [
-    48.91,
-    27.25,
-    23.84
+    48.58,
+    27.61,
+    23.81
    ],
-   "entropy": 1.0459,
+   "entropy": 1.0478,
    "dispersion": [
-    3.25,
-    2.7,
-    7.25
+    2.74,
+    2.68,
+    5.43
    ],
    "variance": [
-    0.004,
+    0.003,
     0.008,
-    0.079
+    0.044
    ],
    "kelly_max": 1.05,
    "kelly_over1": 2,
-   "payout_avg": 0.921,
+   "payout_avg": 0.919,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-12 21:05:15",
-   "last_time_ms": 1797080715386,
+   "first_time": "2026-12-12 23:06:05",
+   "last_time_ms": 1797087965931,
    "quality": "ok",
    "home": "赫拉德茨克拉洛韦",
    "away": "布尔诺兵工厂",
