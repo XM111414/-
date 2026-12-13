@@ -1,9 +1,9 @@
 {
  "meta": {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13 19:17:48",
-  "total": 79,
-  "with_micro": 79,
+  "updated_at": "2026-12-13 21:19:32",
+  "total": 78,
+  "with_micro": 78,
   "coverage": 100.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
@@ -3082,9 +3082,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 14,
-    "平局": 18,
-    "客胜": 15
+    "主胜": 15,
+    "平局": 19,
+    "客胜": 16
    },
    "avg_open": [
     1.46,
@@ -3093,32 +3093,32 @@
    ],
    "avg_close": [
     1.467,
-    4.264,
-    5.324
+    4.262,
+    5.321
    ],
    "close_probs": [
-    61.74,
-    21.24,
-    17.01
+    61.73,
+    21.25,
+    17.02
    ],
-   "entropy": 0.9281,
+   "entropy": 0.9283,
    "dispersion": [
-    1.53,
+    1.57,
     4.11,
-    4.77
+    4.8
    ],
    "variance": [
     0.001,
     0.031,
-    0.064
+    0.065
    ],
    "kelly_max": 0.99,
    "kelly_over1": 0,
    "payout_avg": 0.906,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-13 19:08:03",
-   "last_time_ms": 1797160083834,
+   "first_time": "2026-12-13 21:09:38",
+   "last_time_ms": 1797167378149,
    "quality": "ok",
    "home": "登德尔",
    "away": "利尔斯",
@@ -3584,71 +3584,6 @@
    "double_choice": "主胜+客胜",
    "total_p": 68.0,
    "grade": "B"
-  },
-  "181": {
-   "mid": "4568150",
-   "n_companies": 42,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    42
-   ],
-   "close_votes": [
-    0,
-    0,
-    42
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 26,
-    "平局": 30,
-    "客胜": 30
-   },
-   "avg_open": [
-    3.81,
-    3.635,
-    1.764
-   ],
-   "avg_close": [
-    3.81,
-    3.635,
-    1.792
-   ],
-   "close_probs": [
-    23.96,
-    25.11,
-    50.93
-   ],
-   "entropy": 1.0329,
-   "dispersion": [
-    4.5,
-    3.85,
-    2.39
-   ],
-   "variance": [
-    0.029,
-    0.02,
-    0.002
-   ],
-   "kelly_max": 1.05,
-   "kelly_over1": 2,
-   "payout_avg": 0.913,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-13 15:16:41",
-   "last_time_ms": 1797146201425,
-   "quality": "ok",
-   "home": "韦尔斯赫塔",
-   "away": "圣珀尔滕",
-   "league": "奥乙",
-   "time": "17:25",
-   "match_date": "2026-12-13",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 72.7,
-   "grade": "A"
   },
   "259": {
    "mid": "4578271",
@@ -4887,58 +4822,58 @@
   },
   "242": {
    "mid": "4568998",
-   "n_companies": 34,
+   "n_companies": 35,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    34,
+    35,
     0,
     0
    ],
    "close_votes": [
-    34,
+    35,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 13,
+    "主胜": 16,
     "平局": 13,
     "客胜": 16
    },
    "avg_open": [
-    1.528,
-    4.054,
-    5.371
+    1.526,
+    4.056,
+    5.364
    ],
    "avg_close": [
-    1.521,
-    4.08,
-    5.466
+    1.52,
+    4.082,
+    5.454
    ],
    "close_probs": [
     60.57,
-    22.58,
-    16.85
+    22.55,
+    16.88
    ],
-   "entropy": 0.9398,
+   "entropy": 0.9399,
    "dispersion": [
-    2.18,
-    3.75,
-    6.83
+    2.31,
+    3.61,
+    6.82
    ],
    "variance": [
     0.001,
-    0.023,
-    0.139
+    0.022,
+    0.138
    ],
    "kelly_max": 1.12,
-   "kelly_over1": 3,
-   "payout_avg": 0.92,
+   "kelly_over1": 4,
+   "payout_avg": 0.919,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-13 19:08:03",
-   "last_time_ms": 1797160083525,
+   "first_time": "2026-12-13 21:09:38",
+   "last_time_ms": 1797167378058,
    "quality": "ok",
    "home": "布拉格斯拉维亚",
    "away": "利贝雷茨",
