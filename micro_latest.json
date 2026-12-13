@@ -1,9 +1,9 @@
 {
  "meta": {
   "date": "2026-12-13",
-  "updated_at": "2026-12-13 17:14:17",
-  "total": 80,
-  "with_micro": 80,
+  "updated_at": "2026-12-13 19:17:48",
+  "total": 79,
+  "with_micro": 79,
   "coverage": 100.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
@@ -3117,8 +3117,8 @@
    "payout_avg": 0.906,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-13 17:08:40",
-   "last_time_ms": 1797152920303,
+   "first_time": "2026-12-13 19:08:03",
+   "last_time_ms": 1797160083834,
    "quality": "ok",
    "home": "登德尔",
    "away": "利尔斯",
@@ -3324,71 +3324,6 @@
    "double_choice": "主胜+平局",
    "total_p": 70.0,
    "grade": "A"
-  },
-  "180": {
-   "mid": "4590379",
-   "n_companies": 55,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    55,
-    0,
-    0
-   ],
-   "close_votes": [
-    55,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 44,
-    "平局": 46,
-    "客胜": 41
-   },
-   "avg_open": [
-    1.843,
-    3.803,
-    3.565
-   ],
-   "avg_close": [
-    1.887,
-    3.701,
-    3.644
-   ],
-   "close_probs": [
-    49.32,
-    25.14,
-    25.54
-   ],
-   "entropy": 1.0443,
-   "dispersion": [
-    3.16,
-    3.29,
-    4.54
-   ],
-   "variance": [
-    0.004,
-    0.015,
-    0.027
-   ],
-   "kelly_max": 1.07,
-   "kelly_over1": 3,
-   "payout_avg": 0.929,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-13 15:26:13",
-   "last_time_ms": 1797146773368,
-   "quality": "ok",
-   "home": "西悉尼流浪者",
-   "away": "惠灵顿凤凰",
-   "league": "澳超",
-   "time": "15:55",
-   "match_date": "2026-12-13",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 71.4,
-   "grade": "B"
   },
   "249": {
    "mid": "4558960",
@@ -4952,58 +4887,58 @@
   },
   "242": {
    "mid": "4568998",
-   "n_companies": 32,
+   "n_companies": 34,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    32,
+    34,
     0,
     0
    ],
    "close_votes": [
-    32,
+    34,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 8,
-    "平局": 10,
-    "客胜": 11
+    "主胜": 13,
+    "平局": 13,
+    "客胜": 16
    },
    "avg_open": [
-    1.533,
-    4.045,
-    5.34
+    1.528,
+    4.054,
+    5.371
    ],
    "avg_close": [
-    1.529,
-    4.064,
-    5.401
+    1.521,
+    4.08,
+    5.466
    ],
    "close_probs": [
-    60.27,
-    22.67,
-    17.06
+    60.57,
+    22.58,
+    16.85
    ],
-   "entropy": 0.9434,
+   "entropy": 0.9398,
    "dispersion": [
-    1.82,
-    4.09,
-    6.82
+    2.18,
+    3.75,
+    6.83
    ],
    "variance": [
     0.001,
-    0.028,
-    0.136
+    0.023,
+    0.139
    ],
-   "kelly_max": 1.13,
+   "kelly_max": 1.12,
    "kelly_over1": 3,
    "payout_avg": 0.92,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-13 17:08:40",
-   "last_time_ms": 1797152920218,
+   "first_time": "2026-12-13 19:08:03",
+   "last_time_ms": 1797160083525,
    "quality": "ok",
    "home": "布拉格斯拉维亚",
    "away": "利贝雷茨",
