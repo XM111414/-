@@ -1,7 +1,7 @@
 {
  "meta": {
   "date": "2026-12-14",
-  "updated_at": "2026-12-14 23:02:26",
+  "updated_at": "2026-12-15 01:06:54",
   "total": 18,
   "with_micro": 18,
   "coverage": 100.0,
@@ -547,9 +547,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 20,
-    "平局": 16,
-    "客胜": 25
+    "主胜": 24,
+    "平局": 31,
+    "客胜": 27
    },
    "avg_open": [
     2.044,
@@ -557,33 +557,33 @@
     3.203
    ],
    "avg_close": [
-    2.051,
-    3.41,
-    3.236
+    2.049,
+    3.435,
+    3.221
    ],
    "close_probs": [
-    44.74,
-    26.91,
-    28.35
+    44.79,
+    26.72,
+    28.49
    ],
-   "entropy": 1.0705,
+   "entropy": 1.0701,
    "dispersion": [
-    2.66,
-    2.72,
-    4.42
+    2.46,
+    3.3,
+    4.69
    ],
    "variance": [
     0.003,
-    0.009,
-    0.02
+    0.013,
+    0.023
    ],
-   "kelly_max": 1.05,
-   "kelly_over1": 1,
-   "payout_avg": 0.917,
+   "kelly_max": 1.04,
+   "kelly_over1": 2,
+   "payout_avg": 0.916,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-14 13:07:19",
-   "last_time_ms": 1797224839389,
+   "first_time": "2026-12-15 01:04:58",
+   "last_time_ms": 1797267898459,
    "quality": "ok",
    "home": "格利维采皮亚斯特",
    "away": "卢宾扎格勒比",
@@ -597,58 +597,58 @@
   },
   "268": {
    "mid": "4577965",
-   "n_companies": 48,
+   "n_companies": 52,
    "open_fav": "主胜",
-   "close_fav": "客胜",
+   "close_fav": "主胜",
    "open_votes": [
-    30,
+    34,
     0,
     18
    ],
    "close_votes": [
-    14,
+    50,
     0,
-    34
+    2
    ],
-   "flip": true,
+   "flip": false,
    "moved": {
-    "主胜": 39,
-    "平局": 31,
-    "客胜": 40
+    "主胜": 43,
+    "平局": 33,
+    "客胜": 45
    },
    "avg_open": [
     2.504,
-    3.142,
-    2.573
+    3.146,
+    2.577
    ],
    "avg_close": [
-    2.576,
-    3.148,
-    2.511
+    2.44,
+    3.158,
+    2.667
    ],
    "close_probs": [
-    35.16,
-    28.77,
-    36.07
+    37.21,
+    28.75,
+    34.04
    ],
-   "entropy": 1.0938,
+   "entropy": 1.0931,
    "dispersion": [
-    2.68,
-    3.6,
-    3.29
+    3.04,
+    3.37,
+    4.11
    ],
    "variance": [
-    0.005,
-    0.013,
-    0.007
+    0.006,
+    0.011,
+    0.012
    ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.905,
+   "kelly_max": 1.04,
+   "kelly_over1": 1,
+   "payout_avg": 0.907,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-14 13:04:41",
-   "last_time_ms": 1797224681081,
+   "first_time": "2026-12-15 01:04:30",
+   "last_time_ms": 1797267870621,
    "quality": "ok",
    "home": "费尔盖拉斯",
    "away": "托里什恩斯",
