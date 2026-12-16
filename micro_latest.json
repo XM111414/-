@@ -1,80 +1,15 @@
 {
  "meta": {
   "date": "2026-12-16",
-  "updated_at": "2026-12-16 19:15:55",
-  "total": 11,
-  "with_micro": 11,
+  "updated_at": "2026-12-16 21:13:19",
+  "total": 9,
+  "with_micro": 9,
   "coverage": 100.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
  },
  "micro": {
-  "9": {
-   "mid": "4555326",
-   "n_companies": 55,
-   "open_fav": "主胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    55,
-    0,
-    0
-   ],
-   "close_votes": [
-    1,
-    0,
-    54
-   ],
-   "flip": true,
-   "moved": {
-    "主胜": 55,
-    "平局": 44,
-    "客胜": 55
-   },
-   "avg_open": [
-    2.455,
-    3.177,
-    2.729
-   ],
-   "avg_close": [
-    3.014,
-    3.209,
-    2.279
-   ],
-   "close_probs": [
-    30.66,
-    28.8,
-    40.55
-   ],
-   "entropy": 1.087,
-   "dispersion": [
-    5.4,
-    3.62,
-    4.5
-   ],
-   "variance": [
-    0.026,
-    0.014,
-    0.011
-   ],
-   "kelly_max": 1.14,
-   "kelly_over1": 2,
-   "payout_avg": 0.922,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-16 19:10:18",
-   "last_time_ms": 1797419418626,
-   "quality": "ok",
-   "home": "鹿岛鹿角",
-   "away": "町田泽维亚",
-   "league": "J1联赛",
-   "time": "17:55",
-   "match_date": "2026-12-16",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 70.0,
-   "grade": "A"
-  },
   "13": {
    "mid": "4675840",
    "n_companies": 55,
@@ -139,71 +74,6 @@
    "double_choice": "客胜+主胜",
    "total_p": 68.0,
    "grade": "B"
-  },
-  "10": {
-   "mid": "4555352",
-   "n_companies": 54,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    54
-   ],
-   "close_votes": [
-    0,
-    0,
-    54
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 41,
-    "平局": 38,
-    "客胜": 52
-   },
-   "avg_open": [
-    3.604,
-    3.661,
-    1.863
-   ],
-   "avg_close": [
-    3.552,
-    3.595,
-    1.91
-   ],
-   "close_probs": [
-    25.99,
-    25.68,
-    48.33
-   ],
-   "entropy": 1.0507,
-   "dispersion": [
-    5.82,
-    3.82,
-    3.41
-   ],
-   "variance": [
-    0.043,
-    0.019,
-    0.004
-   ],
-   "kelly_max": 1.14,
-   "kelly_over1": 3,
-   "payout_avg": 0.922,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-16 19:13:41",
-   "last_time_ms": 1797419621616,
-   "quality": "ok",
-   "home": "大阪钢巴",
-   "away": "柏太阳神",
-   "league": "J1联赛",
-   "time": "17:55",
-   "match_date": "2026-12-16",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 68.0,
-   "grade": "A"
   },
   "18": {
    "mid": "4646641",
@@ -287,9 +157,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 40,
-    "平局": 28,
-    "客胜": 42
+    "主胜": 44,
+    "平局": 40,
+    "客胜": 44
    },
    "avg_open": [
     1.302,
@@ -297,33 +167,33 @@
     6.649
    ],
    "avg_close": [
-    1.271,
-    5.437,
-    7.503
+    1.244,
+    5.794,
+    8.015
    ],
    "close_probs": [
-    71.27,
-    16.66,
-    12.07
+    73.0,
+    15.67,
+    11.33
    ],
-   "entropy": 0.7952,
+   "entropy": 0.7669,
    "dispersion": [
-    2.14,
-    6.36,
-    9.57
+    2.23,
+    7.55,
+    9.49
    ],
    "variance": [
     0.001,
-    0.12,
-    0.516
+    0.191,
+    0.579
    ],
-   "kelly_max": 1.17,
-   "kelly_over1": 7,
-   "payout_avg": 0.904,
+   "kelly_max": 1.14,
+   "kelly_over1": 11,
+   "payout_avg": 0.908,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-16 12:04:47",
-   "last_time_ms": 1797393887783,
+   "first_time": "2026-12-16 21:11:21",
+   "last_time_ms": 1797426681574,
    "quality": "ok",
    "home": "比尔肖特",
    "away": "布鲁日NXT",
@@ -612,9 +482,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 28,
-    "平局": 26,
-    "客胜": 29
+    "主胜": 40,
+    "平局": 35,
+    "客胜": 40
    },
    "avg_open": [
     2.009,
@@ -622,33 +492,33 @@
     3.245
    ],
    "avg_close": [
-    1.973,
-    3.562,
-    3.319
+    1.984,
+    3.542,
+    3.309
    ],
    "close_probs": [
-    46.55,
-    25.78,
-    27.67
+    46.3,
+    25.94,
+    27.76
    ],
-   "entropy": 1.0609,
+   "entropy": 1.0623,
    "dispersion": [
-    4.17,
-    3.57,
-    5.85
+    2.99,
+    3.26,
+    5.56
    ],
    "variance": [
-    0.007,
-    0.016,
-    0.038
+    0.004,
+    0.013,
+    0.034
    ],
-   "kelly_max": 1.05,
-   "kelly_over1": 2,
+   "kelly_max": 1.02,
+   "kelly_over1": 1,
    "payout_avg": 0.918,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-16 12:03:52",
-   "last_time_ms": 1797393832605,
+   "first_time": "2026-12-16 21:11:47",
+   "last_time_ms": 1797426707572,
    "quality": "ok",
    "home": "乔治罗尼亚",
    "away": "什切青波贡",
