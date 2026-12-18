@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-18",
-  "updated_at": "2026-12-18 19:21:42",
-  "total": 35,
-  "with_micro": 33,
-  "coverage": 94.3,
+  "updated_at": "2026-12-18 21:08:34",
+  "total": 34,
+  "with_micro": 32,
+  "coverage": 94.1,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -790,71 +790,6 @@
    "total_p": 68.0,
    "grade": "B"
   },
-  "1": {
-   "mid": "4590392",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    54,
-    0,
-    0
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 54,
-    "平局": 52,
-    "客胜": 54
-   },
-   "avg_open": [
-    1.7,
-    3.865,
-    4.209
-   ],
-   "avg_close": [
-    1.509,
-    4.161,
-    5.824
-   ],
-   "close_probs": [
-    61.66,
-    22.36,
-    15.98
-   ],
-   "entropy": 0.9261,
-   "dispersion": [
-    3.9,
-    4.72,
-    9.08
-   ],
-   "variance": [
-    0.003,
-    0.039,
-    0.279
-   ],
-   "kelly_max": 1.16,
-   "kelly_over1": 8,
-   "payout_avg": 0.928,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-18 19:14:12",
-   "last_time_ms": 1797592452797,
-   "quality": "ok",
-   "home": "悉尼FC",
-   "away": "珀斯光荣",
-   "league": "澳超",
-   "time": "16:35",
-   "match_date": "2026-12-18",
-   "handicap": -1,
-   "double_choice": "主胜+客胜",
-   "total_p": 72.7,
-   "grade": "B"
-  },
   "23": {
    "mid": "4566284",
    "n_companies": 56,
@@ -882,33 +817,33 @@
     9.244
    ],
    "avg_close": [
-    1.331,
-    5.859,
-    7.212
+    1.327,
+    5.888,
+    7.241
    ],
    "close_probs": [
-    70.84,
-    16.09,
-    13.07
+    70.99,
+    16.0,
+    13.01
    ],
-   "entropy": 0.8042,
+   "entropy": 0.8018,
    "dispersion": [
-    2.63,
-    5.68,
-    7.44
+    2.55,
+    5.56,
+    7.54
    ],
    "variance": [
     0.001,
-    0.111,
-    0.288
+    0.107,
+    0.298
    ],
-   "kelly_max": 1.13,
-   "kelly_over1": 14,
-   "payout_avg": 0.942,
+   "kelly_max": 1.15,
+   "kelly_over1": 12,
+   "payout_avg": 0.941,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-18 19:09:01",
-   "last_time_ms": 1797592141164,
+   "first_time": "2026-12-18 21:04:32",
+   "last_time_ms": 1797599072458,
    "quality": "ok",
    "home": "拜仁慕尼黑",
    "away": "云达不来梅",
@@ -1960,71 +1895,6 @@
    "total_p": 68.0,
    "grade": "B"
   },
-  "35": {
-   "mid": "4590396",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    53,
-    0,
-    0
-   ],
-   "close_votes": [
-    53,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 48,
-    "平局": 35,
-    "客胜": 48
-   },
-   "avg_open": [
-    2.153,
-    3.455,
-    3.036
-   ],
-   "avg_close": [
-    2.072,
-    3.453,
-    3.278
-   ],
-   "close_probs": [
-    44.8,
-    26.88,
-    28.32
-   ],
-   "entropy": 1.0702,
-   "dispersion": [
-    3.39,
-    3.35,
-    4.35
-   ],
-   "variance": [
-    0.005,
-    0.013,
-    0.02
-   ],
-   "kelly_max": 1.01,
-   "kelly_over1": 3,
-   "payout_avg": 0.928,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-18 19:06:28",
-   "last_time_ms": 1797591988564,
-   "quality": "ok",
-   "home": "惠灵顿凤凰",
-   "away": "奥克兰FC",
-   "league": "澳超",
-   "time": "11:55",
-   "match_date": "2026-12-19",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 68.0,
-   "grade": "B"
-  },
   "33": {
    "mid": "4555334",
    "n_companies": 53,
@@ -2154,6 +2024,71 @@
    "double_choice": "客胜+主胜",
    "total_p": 68.0,
    "grade": "A"
+  },
+  "35": {
+   "mid": "4590396",
+   "n_companies": 53,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    53,
+    0,
+    0
+   ],
+   "close_votes": [
+    53,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 48,
+    "平局": 35,
+    "客胜": 48
+   },
+   "avg_open": [
+    2.153,
+    3.455,
+    3.036
+   ],
+   "avg_close": [
+    2.072,
+    3.453,
+    3.278
+   ],
+   "close_probs": [
+    44.8,
+    26.88,
+    28.32
+   ],
+   "entropy": 1.0702,
+   "dispersion": [
+    3.39,
+    3.35,
+    4.35
+   ],
+   "variance": [
+    0.005,
+    0.013,
+    0.02
+   ],
+   "kelly_max": 1.01,
+   "kelly_over1": 3,
+   "payout_avg": 0.928,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-18 19:06:28",
+   "last_time_ms": 1797591988564,
+   "quality": "ok",
+   "home": "惠灵顿凤凰",
+   "away": "奥克兰FC",
+   "league": "澳超",
+   "time": "11:55",
+   "match_date": "2026-12-19",
+   "handicap": 0,
+   "double_choice": "客胜+主胜",
+   "total_p": 68.0,
+   "grade": "B"
   }
  }
 }
