@@ -1,9 +1,9 @@
 {
  "meta": {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19 21:13:55",
-  "total": 95,
-  "with_micro": 94,
+  "updated_at": "2026-12-19 23:11:56",
+  "total": 91,
+  "with_micro": 90,
   "coverage": 98.9,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
@@ -593,71 +593,6 @@
    "handicap": -1,
    "double_choice": "客胜+主胜",
    "total_p": 72.0,
-   "grade": "B"
-  },
-  "47": {
-   "mid": "4566727",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    54,
-    0,
-    0
-   ],
-   "close_votes": [
-    54,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 51,
-    "平局": 37,
-    "客胜": 50
-   },
-   "avg_open": [
-    1.843,
-    3.718,
-    3.694
-   ],
-   "avg_close": [
-    1.812,
-    3.709,
-    3.948
-   ],
-   "close_probs": [
-    51.35,
-    25.09,
-    23.57
-   ],
-   "entropy": 1.0298,
-   "dispersion": [
-    2.55,
-    3.12,
-    4.17
-   ],
-   "variance": [
-    0.002,
-    0.013,
-    0.027
-   ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.93,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-19 13:12:01",
-   "last_time_ms": 1797657121112,
-   "quality": "ok",
-   "home": "沃尔夫斯堡",
-   "away": "比勒费尔德",
-   "league": "德乙",
-   "time": "19:55",
-   "match_date": "2026-12-19",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 73.4,
    "grade": "B"
   },
   "74": {
@@ -1373,71 +1308,6 @@
    "handicap": -1,
    "double_choice": "客胜+主胜",
    "total_p": 68.0,
-   "grade": "B"
-  },
-  "49": {
-   "mid": "4566714",
-   "n_companies": 54,
-   "open_fav": "主胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    47,
-    0,
-    7
-   ],
-   "close_votes": [
-    1,
-    0,
-    53
-   ],
-   "flip": true,
-   "moved": {
-    "主胜": 50,
-    "平局": 40,
-    "客胜": 49
-   },
-   "avg_open": [
-    2.462,
-    3.509,
-    2.53
-   ],
-   "avg_close": [
-    2.64,
-    3.596,
-    2.396
-   ],
-   "close_probs": [
-    35.26,
-    25.89,
-    38.85
-   ],
-   "entropy": 1.0847,
-   "dispersion": [
-    3.29,
-    3.11,
-    2.81
-   ],
-   "variance": [
-    0.008,
-    0.012,
-    0.005
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 1,
-   "payout_avg": 0.931,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-19 13:07:26",
-   "last_time_ms": 1797656846422,
-   "quality": "ok",
-   "home": "卡尔斯鲁厄",
-   "away": "德累斯顿",
-   "league": "德乙",
-   "time": "19:55",
-   "match_date": "2026-12-19",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 71.6,
    "grade": "B"
   },
   "136": {
@@ -3843,136 +3713,6 @@
    "handicap": 0,
    "double_choice": "客胜+平局",
    "total_p": 72.0,
-   "grade": "B"
-  },
-  "46": {
-   "mid": "4567939",
-   "n_companies": 51,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    51,
-    0,
-    0
-   ],
-   "close_votes": [
-    51,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 47,
-    "平局": 33,
-    "客胜": 43
-   },
-   "avg_open": [
-    1.807,
-    3.412,
-    3.92
-   ],
-   "avg_close": [
-    1.765,
-    3.473,
-    4.162
-   ],
-   "close_probs": [
-    51.75,
-    26.3,
-    21.95
-   ],
-   "entropy": 1.025,
-   "dispersion": [
-    2.4,
-    3.25,
-    5.3
-   ],
-   "variance": [
-    0.002,
-    0.013,
-    0.049
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 1,
-   "payout_avg": 0.913,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-19 13:12:19",
-   "last_time_ms": 1797657139350,
-   "quality": "ok",
-   "home": "塞普西",
-   "away": "奇克塞雷达",
-   "league": "罗甲",
-   "time": "19:25",
-   "match_date": "2026-12-19",
-   "handicap": -1,
-   "double_choice": "客胜+主胜",
-   "total_p": 72.0,
-   "grade": "B"
-  },
-  "48": {
-   "mid": "4566709",
-   "n_companies": 40,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    9,
-    0,
-    31
-   ],
-   "close_votes": [
-    0,
-    0,
-    40
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 39,
-    "平局": 30,
-    "客胜": 38
-   },
-   "avg_open": [
-    2.544,
-    3.574,
-    2.422
-   ],
-   "avg_close": [
-    2.826,
-    3.605,
-    2.273
-   ],
-   "close_probs": [
-    33.03,
-    25.9,
-    41.07
-   ],
-   "entropy": 1.0812,
-   "dispersion": [
-    3.51,
-    3.96,
-    3.49
-   ],
-   "variance": [
-    0.01,
-    0.02,
-    0.006
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 2,
-   "payout_avg": 0.931,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-19 13:03:59",
-   "last_time_ms": 1797656639785,
-   "quality": "ok",
-   "home": "圣保利",
-   "away": "柏林赫塔",
-   "league": "德乙",
-   "time": "19:55",
-   "match_date": "2026-12-19",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 68.0,
    "grade": "B"
   },
   "81": {
