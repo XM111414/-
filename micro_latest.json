@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-19",
-  "updated_at": "2026-12-19 18:44:02",
-  "total": 96,
-  "with_micro": 95,
-  "coverage": 99.0,
+  "updated_at": "2026-12-19 19:06:05",
+  "total": 95,
+  "with_micro": 94,
+  "coverage": 98.9,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -3648,71 +3648,6 @@
    "handicap": -1,
    "double_choice": "客胜+主胜",
    "total_p": 68.0,
-   "grade": "B"
-  },
-  "45": {
-   "mid": "4590434",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    50,
-    0,
-    3
-   ],
-   "close_votes": [
-    52,
-    0,
-    1
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 50,
-    "平局": 42,
-    "客胜": 51
-   },
-   "avg_open": [
-    2.348,
-    3.399,
-    2.744
-   ],
-   "avg_close": [
-    2.335,
-    3.318,
-    2.911
-   ],
-   "close_probs": [
-    39.91,
-    28.08,
-    32.01
-   ],
-   "entropy": 1.0879,
-   "dispersion": [
-    4.47,
-    3.77,
-    5.76
-   ],
-   "variance": [
-    0.011,
-    0.016,
-    0.028
-   ],
-   "kelly_max": 1.08,
-   "kelly_over1": 7,
-   "payout_avg": 0.93,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-19 13:10:34",
-   "last_time_ms": 1797657034375,
-   "quality": "ok",
-   "home": "墨尔本城",
-   "away": "墨尔本胜利",
-   "league": "澳超",
-   "time": "16:35",
-   "match_date": "2026-12-19",
-   "handicap": 0,
-   "double_choice": "主胜+客胜",
-   "total_p": 69.3,
    "grade": "B"
   },
   "103": {
