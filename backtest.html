@@ -23,22 +23,22 @@ td.r,th.r{text-align:right}
 @media(max-width:900px){.grid2{grid-template-columns:1fr}}
 </style></head><body><div class="wrap">
 <h1>回测与市场基准</h1>
-<div class="sub">生成于 2026-12-21 23:21:08 · 样本：5759 场已复盘（100 天） · 市场基准子集：3373 场（让球=0 且威廉希尔三向赔率完整） · 方法：扩展窗口重校准（无前视）</div>
+<div class="sub">生成于 2026-12-22 01:09:24 · 样本：5760 场已复盘（101 天） · 市场基准子集：3373 场（让球=0 且威廉希尔三向赔率完整） · 方法：扩展窗口重校准（无前视）</div>
 
 <div class="cards">
-<div class="card"><div class="k">已判场次</div><div class="v">5759</div><div class="s">100 天复盘</div></div>
+<div class="card"><div class="k">已判场次</div><div class="v">5760</div><div class="s">101 天复盘</div></div>
 <div class="card"><div class="k">原始 Brier</div><div class="v">0.2018</div><div class="s">越低越准（双选口径）</div></div>
-<div class="card"><div class="k">log-loss</div><div class="v">0.5970</div><div class="s">双选口径</div></div>
-<div class="card"><div class="k">ECE（10 分桶）</div><div class="v">0.1059</div><div class="s">声称 vs 实际 平均偏差</div></div>
+<div class="card"><div class="k">log-loss</div><div class="v">0.5969</div><div class="s">双选口径</div></div>
+<div class="card"><div class="k">ECE（10 分桶）</div><div class="v">0.1058</div><div class="s">声称 vs 实际 平均偏差</div></div>
 <div class="card"><div class="k">命中率</div><div class="v">72.5%</div><div class="s">通过场 47.7%</div></div>
 <div class="card"><div class="k">重校准后 Brier</div><div class="v">0.2000</div><div class="s">+ 改善 +0.0018</div></div>
 </div>
 
 <h2>1. 校准曲线（声称概率 vs 实际命中）</h2>
 <div class="panel">
-<svg viewBox="0 0 650 250" width="100%"><line x1="0" y1="240" x2="640" y2="0" stroke="#323a49" stroke-dasharray="4 4"/><circle cx="32.0" cy="79.0" r="3.5" fill="#4da3ff"/><rect x="27.0" y="101.8" width="10" height="10" fill="#ffb84d" transform="rotate(45 32.0 106.8)"/><circle cx="96.0" cy="76.6" r="3.5" fill="#4da3ff"/><rect x="91.0" y="13.3" width="10" height="10" fill="#ffb84d" transform="rotate(45 96.0 18.3)"/><circle cx="160.0" cy="73.7" r="3.5" fill="#4da3ff"/><rect x="155.0" y="78.8" width="10" height="10" fill="#ffb84d" transform="rotate(45 160.0 83.8)"/><circle cx="224.0" cy="71.6" r="3.5" fill="#4da3ff"/><rect x="219.0" y="54.2" width="10" height="10" fill="#ffb84d" transform="rotate(45 224.0 59.2)"/><circle cx="288.0" cy="68.4" r="3.5" fill="#4da3ff"/><rect x="283.0" y="61.7" width="10" height="10" fill="#ffb84d" transform="rotate(45 288.0 66.7)"/><circle cx="352.0" cy="67.2" r="3.5" fill="#4da3ff"/><rect x="347.0" y="109.6" width="10" height="10" fill="#ffb84d" transform="rotate(45 352.0 114.6)"/><circle cx="416.0" cy="67.2" r="3.5" fill="#4da3ff"/><rect x="411.0" y="7.1" width="10" height="10" fill="#ffb84d" transform="rotate(45 416.0 12.1)"/><circle cx="480.0" cy="64.4" r="3.5" fill="#4da3ff"/><rect x="475.0" y="56.7" width="10" height="10" fill="#ffb84d" transform="rotate(45 480.0 61.7)"/><circle cx="544.0" cy="56.4" r="3.5" fill="#4da3ff"/><rect x="539.0" y="77.1" width="10" height="10" fill="#ffb84d" transform="rotate(45 544.0 82.1)"/><circle cx="608.0" cy="42.1" r="3.5" fill="#4da3ff"/><rect x="603.0" y="50.0" width="10" height="10" fill="#ffb84d" transform="rotate(45 608.0 55.0)"/>
+<svg viewBox="0 0 650 250" width="100%"><line x1="0" y1="240" x2="640" y2="0" stroke="#323a49" stroke-dasharray="4 4"/><circle cx="32.0" cy="79.0" r="3.5" fill="#4da3ff"/><rect x="27.0" y="101.7" width="10" height="10" fill="#ffb84d" transform="rotate(45 32.0 106.7)"/><circle cx="96.0" cy="76.6" r="3.5" fill="#4da3ff"/><rect x="91.0" y="13.3" width="10" height="10" fill="#ffb84d" transform="rotate(45 96.0 18.3)"/><circle cx="160.0" cy="73.7" r="3.5" fill="#4da3ff"/><rect x="155.0" y="78.8" width="10" height="10" fill="#ffb84d" transform="rotate(45 160.0 83.8)"/><circle cx="224.0" cy="71.6" r="3.5" fill="#4da3ff"/><rect x="219.0" y="54.2" width="10" height="10" fill="#ffb84d" transform="rotate(45 224.0 59.2)"/><circle cx="288.0" cy="68.4" r="3.5" fill="#4da3ff"/><rect x="283.0" y="61.7" width="10" height="10" fill="#ffb84d" transform="rotate(45 288.0 66.7)"/><circle cx="352.0" cy="67.2" r="3.5" fill="#4da3ff"/><rect x="347.0" y="109.6" width="10" height="10" fill="#ffb84d" transform="rotate(45 352.0 114.6)"/><circle cx="416.0" cy="67.2" r="3.5" fill="#4da3ff"/><rect x="411.0" y="7.1" width="10" height="10" fill="#ffb84d" transform="rotate(45 416.0 12.1)"/><circle cx="480.0" cy="64.4" r="3.5" fill="#4da3ff"/><rect x="475.0" y="56.7" width="10" height="10" fill="#ffb84d" transform="rotate(45 480.0 61.7)"/><circle cx="544.0" cy="56.4" r="3.5" fill="#4da3ff"/><rect x="539.0" y="77.1" width="10" height="10" fill="#ffb84d" transform="rotate(45 544.0 82.1)"/><circle cx="608.0" cy="42.1" r="3.5" fill="#4da3ff"/><rect x="603.0" y="50.0" width="10" height="10" fill="#ffb84d" transform="rotate(45 608.0 55.0)"/>
 <text x="6" y="14" fill="#98a2b3" font-size="10">● 桶概率均值（10 分桶）　◆ 桶实际命中率　虚线 = 完美校准</text></svg>
-<div class="muted">ECE = 0.1059（加权平均 |声称−实际|，越小越好）。命中率点若整体低于对角线 → 概率系统性虚高。</div>
+<div class="muted">ECE = 0.1058（加权平均 |声称−实际|，越小越好）。命中率点若整体低于对角线 → 概率系统性虚高。</div>
 </div>
 
 <h2>2. 市场去水基准（同双选腿，让球=0 子集）</h2>
@@ -50,7 +50,7 @@ td.r,th.r{text-align:right}
 
 <h2>3. 滚动校准漂移（最近 14 天·7 日窗口）</h2>
 <div class="panel">
-<svg viewBox="0 0 650 190" width="100%"><line x1="0" y1="180" x2="640" y2="0.0" stroke="#323a49" stroke-dasharray="4 4" stroke-width="1"/><polyline points="0.0,49.0 49.2,52.9 98.5,54.4 147.7,54.0 196.9,52.9 246.2,52.0 295.4,49.3 344.6,49.0 393.8,46.3 443.1,44.6 492.3,42.8 541.5,45.5 590.8,46.8 640.0,46.3" fill="none" stroke="#ff6b6b" stroke-width="2"/><text x="636" y="14" text-anchor="end" fill="#98a2b3" font-size="10">实际命中 7日均值</text><line x1="0" y1="180" x2="640" y2="0.0" stroke="#323a49" stroke-dasharray="4 4" stroke-width="1"/><polyline points="0.0,54.2 49.2,54.2 98.5,54.0 147.7,54.0 196.9,54.2 246.2,54.2 295.4,54.0 344.6,54.0 393.8,54.0 443.1,54.0 492.3,54.2 541.5,54.0 590.8,54.4 640.0,54.7" fill="none" stroke="#3ddc97" stroke-width="2"/><text x="636" y="14" text-anchor="end" fill="#98a2b3" font-size="10">声称概率 7日均值</text>
+<svg viewBox="0 0 650 190" width="100%"><line x1="0" y1="180" x2="640" y2="0.0" stroke="#323a49" stroke-dasharray="4 4" stroke-width="1"/><polyline points="0.0,52.9 49.2,54.4 98.5,54.0 147.7,52.9 196.9,52.0 246.2,49.3 295.4,49.0 344.6,46.3 393.8,44.6 443.1,42.8 492.3,45.5 541.5,46.8 590.8,46.3 640.0,47.7" fill="none" stroke="#ff6b6b" stroke-width="2"/><text x="636" y="14" text-anchor="end" fill="#98a2b3" font-size="10">实际命中 7日均值</text><line x1="0" y1="180" x2="640" y2="0.0" stroke="#323a49" stroke-dasharray="4 4" stroke-width="1"/><polyline points="0.0,54.2 49.2,54.0 98.5,54.0 147.7,54.2 196.9,54.2 246.2,54.0 295.4,54.0 344.6,54.0 393.8,54.0 443.1,54.2 492.3,54.0 541.5,54.4 590.8,54.7 640.0,54.7" fill="none" stroke="#3ddc97" stroke-width="2"/><text x="636" y="14" text-anchor="end" fill="#98a2b3" font-size="10">声称概率 7日均值</text>
 <text x="6" y="14" fill="#98a2b3" font-size="10">■ 声称概率均值　■ 实际命中率</text></svg>
 </div>
 
