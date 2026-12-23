@@ -1,470 +1,15 @@
 {
  "meta": {
   "date": "2026-12-23",
-  "updated_at": "2026-12-23 01:13:32",
-  "total": 14,
-  "with_micro": 14,
+  "updated_at": "2026-12-23 15:11:44",
+  "total": 7,
+  "with_micro": 7,
   "coverage": 100.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
  },
  "micro": {
-  "1": {
-   "mid": "4577972",
-   "n_companies": 47,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    47
-   ],
-   "close_votes": [
-    0,
-    0,
-    47
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 37,
-    "平局": 27,
-    "客胜": 37
-   },
-   "avg_open": [
-    3.512,
-    3.48,
-    1.875
-   ],
-   "avg_close": [
-    3.596,
-    3.532,
-    1.858
-   ],
-   "close_probs": [
-    25.29,
-    25.75,
-    48.95
-   ],
-   "entropy": 1.0467,
-   "dispersion": [
-    4.36,
-    3.92,
-    2.68
-   ],
-   "variance": [
-    0.025,
-    0.019,
-    0.002
-   ],
-   "kelly_max": 0.99,
-   "kelly_over1": 0,
-   "payout_avg": 0.909,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:09:48",
-   "last_time_ms": 1797937788397,
-   "quality": "ok",
-   "home": "波尔图B队",
-   "away": "葡萄牙体育B队",
-   "league": "葡甲",
-   "time": "01:55",
-   "match_date": "2026-12-22",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 68.0,
-   "grade": "B"
-  },
-  "2": {
-   "mid": "4578278",
-   "n_companies": 55,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    55,
-    0,
-    0
-   ],
-   "close_votes": [
-    55,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 51,
-    "平局": 49,
-    "客胜": 51
-   },
-   "avg_open": [
-    1.357,
-    4.715,
-    7.573
-   ],
-   "avg_close": [
-    1.443,
-    4.502,
-    6.444
-   ],
-   "close_probs": [
-    64.75,
-    20.75,
-    14.5
-   ],
-   "entropy": 0.8878,
-   "dispersion": [
-    3.14,
-    3.51,
-    8.29
-   ],
-   "variance": [
-    0.002,
-    0.025,
-    0.285
-   ],
-   "kelly_max": 1.11,
-   "kelly_over1": 13,
-   "payout_avg": 0.933,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:10:12",
-   "last_time_ms": 1797937812808,
-   "quality": "ok",
-   "home": "布拉加",
-   "away": "维塞乌学院",
-   "league": "葡超",
-   "time": "02:40",
-   "match_date": "2026-12-22",
-   "handicap": -1,
-   "double_choice": "主胜+客胜",
-   "total_p": 65.6,
-   "grade": "B"
-  },
-  "3": {
-   "mid": "4675749",
-   "n_companies": 52,
-   "open_fav": "客胜",
-   "close_fav": "客胜",
-   "open_votes": [
-    0,
-    0,
-    52
-   ],
-   "close_votes": [
-    0,
-    0,
-    52
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 52,
-    "平局": 51,
-    "客胜": 49
-   },
-   "avg_open": [
-    3.401,
-    3.718,
-    1.871
-   ],
-   "avg_close": [
-    4.442,
-    3.913,
-    1.613
-   ],
-   "close_probs": [
-    20.45,
-    23.22,
-    56.33
-   ],
-   "entropy": 0.987,
-   "dispersion": [
-    6.5,
-    5.04,
-    2.48
-   ],
-   "variance": [
-    0.083,
-    0.039,
-    0.002
-   ],
-   "kelly_max": 1.09,
-   "kelly_over1": 3,
-   "payout_avg": 0.907,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:08:33",
-   "last_time_ms": 1797937713363,
-   "quality": "ok",
-   "home": "巴尼特",
-   "away": "莱斯特城",
-   "league": "英锦赛",
-   "time": "02:55",
-   "match_date": "2026-12-22",
-   "handicap": 1,
-   "double_choice": "主胜+客胜",
-   "total_p": 72.4,
-   "grade": "B"
-  },
-  "4": {
-   "mid": "4675768",
-   "n_companies": 52,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    52,
-    0,
-    0
-   ],
-   "close_votes": [
-    52,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 41,
-    "平局": 49,
-    "客胜": 42
-   },
-   "avg_open": [
-    1.874,
-    3.616,
-    3.38
-   ],
-   "avg_close": [
-    1.93,
-    3.43,
-    3.417
-   ],
-   "close_probs": [
-    47.0,
-    26.45,
-    26.55
-   ],
-   "entropy": 1.0587,
-   "dispersion": [
-    3.21,
-    4.4,
-    3.98
-   ],
-   "variance": [
-    0.004,
-    0.023,
-    0.018
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 2,
-   "payout_avg": 0.906,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:09:00",
-   "last_time_ms": 1797937740839,
-   "quality": "ok",
-   "home": "诺茨郡",
-   "away": "布莱克浦",
-   "league": "英锦赛",
-   "time": "02:55",
-   "match_date": "2026-12-22",
-   "handicap": 0,
-   "double_choice": "主胜+平局",
-   "total_p": 70.0,
-   "grade": "B"
-  },
-  "5": {
-   "mid": "4562465",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    53,
-    0,
-    0
-   ],
-   "close_votes": [
-    53,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 37,
-    "平局": 37,
-    "客胜": 32
-   },
-   "avg_open": [
-    1.994,
-    3.548,
-    3.25
-   ],
-   "avg_close": [
-    2.046,
-    3.497,
-    3.246
-   ],
-   "close_probs": [
-    45.14,
-    26.41,
-    28.45
-   ],
-   "entropy": 1.0683,
-   "dispersion": [
-    2.47,
-    3.21,
-    4.16
-   ],
-   "variance": [
-    0.003,
-    0.013,
-    0.018
-   ],
-   "kelly_max": 1.01,
-   "kelly_over1": 1,
-   "payout_avg": 0.923,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:09:23",
-   "last_time_ms": 1797937763897,
-   "quality": "ok",
-   "home": "曼斯菲尔德",
-   "away": "莱顿东方",
-   "league": "英甲",
-   "time": "03:40",
-   "match_date": "2026-12-22",
-   "handicap": 0,
-   "double_choice": "客胜+主胜",
-   "total_p": 72.0,
-   "grade": "B"
-  },
-  "6": {
-   "mid": "4654851",
-   "n_companies": 56,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    56,
-    0,
-    0
-   ],
-   "close_votes": [
-    56,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 54,
-    "平局": 44,
-    "客胜": 52
-   },
-   "avg_open": [
-    1.61,
-    4.071,
-    4.817
-   ],
-   "avg_close": [
-    1.728,
-    4.061,
-    4.223
-   ],
-   "close_probs": [
-    54.5,
-    23.19,
-    22.3
-   ],
-   "entropy": 1.0043,
-   "dispersion": [
-    3.03,
-    4.18,
-    5.13
-   ],
-   "variance": [
-    0.003,
-    0.029,
-    0.047
-   ],
-   "kelly_max": 1.03,
-   "kelly_over1": 4,
-   "payout_avg": 0.941,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:08:09",
-   "last_time_ms": 1797937689056,
-   "quality": "ok",
-   "home": "国际米兰",
-   "away": "拉齐奥",
-   "league": "意超杯",
-   "time": "03:55",
-   "match_date": "2026-12-22",
-   "handicap": 0,
-   "double_choice": "主胜+平局",
-   "total_p": 70.0,
-   "grade": "B"
-  },
-  "7": {
-   "mid": "4578284",
-   "n_companies": 53,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    53,
-    0,
-    0
-   ],
-   "close_votes": [
-    53,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 35,
-    "平局": 37,
-    "客胜": 38
-   },
-   "avg_open": [
-    1.158,
-    7.531,
-    12.898
-   ],
-   "avg_close": [
-    1.171,
-    7.396,
-    12.706
-   ],
-   "close_probs": [
-    79.97,
-    12.66,
-    7.37
-   ],
-   "entropy": 0.6326,
-   "dispersion": [
-    2.21,
-    7.09,
-    10.99
-   ],
-   "variance": [
-    0.001,
-    0.275,
-    1.951
-   ],
-   "kelly_max": 1.26,
-   "kelly_over1": 18,
-   "payout_avg": 0.934,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-22 19:07:41",
-   "last_time_ms": 1797937661672,
-   "quality": "ok",
-   "home": "葡萄牙体育",
-   "away": "埃斯托里尔",
-   "league": "葡超",
-   "time": "04:40",
-   "match_date": "2026-12-22",
-   "handicap": -2,
-   "double_choice": "主胜+客胜",
-   "total_p": 66.3,
-   "grade": "B"
-  },
   "13": {
    "mid": "4557850",
    "n_companies": 49,
@@ -482,9 +27,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 42,
-    "平局": 37,
-    "客胜": 32
+    "主胜": 46,
+    "平局": 40,
+    "客胜": 37
    },
    "avg_open": [
     1.609,
@@ -492,33 +37,33 @@
     4.64
    ],
    "avg_close": [
-    1.642,
-    3.621,
-    4.604
+    1.659,
+    3.571,
+    4.59
    ],
    "close_probs": [
-    55.25,
-    25.05,
-    19.7
+    54.76,
+    25.44,
+    19.79
    ],
-   "entropy": 0.9946,
+   "entropy": 0.9986,
    "dispersion": [
-    2.21,
-    2.75,
-    5.62
+    2.34,
+    2.9,
+    5.9
    ],
    "variance": [
-    0.001,
-    0.01,
-    0.067
+    0.002,
+    0.011,
+    0.073
    ],
-   "kelly_max": 1.03,
-   "kelly_over1": 1,
-   "payout_avg": 0.906,
+   "kelly_max": 0.99,
+   "kelly_over1": 0,
+   "payout_avg": 0.907,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-23 01:08:20",
-   "last_time_ms": 1797959300401,
+   "first_time": "2026-12-23 15:08:55",
+   "last_time_ms": 1798009735321,
    "quality": "ok",
    "home": "艾尔联",
    "away": "格里诺克摩顿",
@@ -532,71 +77,6 @@
   },
   "8": {
    "mid": "4677206",
-   "n_companies": 43,
-   "open_fav": "主胜",
-   "close_fav": "主胜",
-   "open_votes": [
-    43,
-    0,
-    0
-   ],
-   "close_votes": [
-    43,
-    0,
-    0
-   ],
-   "flip": false,
-   "moved": {
-    "主胜": 25,
-    "平局": 20,
-    "客胜": 24
-   },
-   "avg_open": [
-    1.995,
-    3.224,
-    3.374
-   ],
-   "avg_close": [
-    2.04,
-    3.208,
-    3.292
-   ],
-   "close_probs": [
-    44.33,
-    28.19,
-    27.47
-   ],
-   "entropy": 1.0725,
-   "dispersion": [
-    3.02,
-    3.08,
-    4.21
-   ],
-   "variance": [
-    0.004,
-    0.01,
-    0.019
-   ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.904,
-   "asian_conv": null,
-   "eu_asian_div": null,
-   "first_time": "2026-12-23 01:08:48",
-   "last_time_ms": 1797959328164,
-   "quality": "ok",
-   "home": "OFI克里特",
-   "away": "特里波利斯之星",
-   "league": "希腊杯",
-   "time": "22:55",
-   "match_date": "2026-12-23",
-   "handicap": 0,
-   "double_choice": "主胜+平局",
-   "total_p": 68.0,
-   "grade": "B"
-  },
-  "9": {
-   "mid": "4677204",
    "n_companies": 46,
    "open_fav": "主胜",
    "close_fav": "主胜",
@@ -613,42 +93,107 @@
    "flip": false,
    "moved": {
     "主胜": 35,
-    "平局": 34,
-    "客胜": 35
+    "平局": 29,
+    "客胜": 22
    },
    "avg_open": [
-    2.228,
-    3.201,
-    2.867
+    1.996,
+    3.219,
+    3.368
    ],
    "avg_close": [
-    2.225,
-    3.259,
-    2.847
+    2.034,
+    3.206,
+    3.328
    ],
    "close_probs": [
-    40.58,
-    27.71,
-    31.71
+    44.53,
+    28.25,
+    27.22
    ],
-   "entropy": 1.0858,
+   "entropy": 1.0715,
    "dispersion": [
-    2.43,
-    3.77,
-    3.65
+    2.97,
+    3.55,
+    4.81
    ],
    "variance": [
-    0.003,
-    0.015,
-    0.011
+    0.004,
+    0.013,
+    0.026
    ],
    "kelly_max": 1.0,
    "kelly_over1": 0,
-   "payout_avg": 0.902,
+   "payout_avg": 0.905,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-23 01:10:07",
-   "last_time_ms": 1797959407839,
+   "first_time": "2026-12-23 15:09:46",
+   "last_time_ms": 1798009786905,
+   "quality": "ok",
+   "home": "OFI克里特",
+   "away": "特里波利斯之星",
+   "league": "希腊杯",
+   "time": "22:55",
+   "match_date": "2026-12-23",
+   "handicap": 0,
+   "double_choice": "主胜+平局",
+   "total_p": 68.0,
+   "grade": "B"
+  },
+  "9": {
+   "mid": "4677204",
+   "n_companies": 51,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    51,
+    0,
+    0
+   ],
+   "close_votes": [
+    51,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 39,
+    "平局": 35,
+    "客胜": 41
+   },
+   "avg_open": [
+    2.223,
+    3.205,
+    2.87
+   ],
+   "avg_close": [
+    2.208,
+    3.255,
+    2.887
+   ],
+   "close_probs": [
+    40.93,
+    27.77,
+    31.3
+   ],
+   "entropy": 1.085,
+   "dispersion": [
+    2.7,
+    3.34,
+    3.88
+   ],
+   "variance": [
+    0.004,
+    0.012,
+    0.013
+   ],
+   "kelly_max": 1.0,
+   "kelly_over1": 0,
+   "payout_avg": 0.903,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-23 15:09:20",
+   "last_time_ms": 1798009760510,
    "quality": "ok",
    "home": "基菲西亚",
    "away": "卡拉玛塔",
@@ -662,58 +207,58 @@
   },
   "14": {
    "mid": "4577976",
-   "n_companies": 44,
+   "n_companies": 49,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    44,
+    49,
     0,
     0
    ],
    "close_votes": [
-    44,
+    49,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 27,
-    "平局": 19,
-    "客胜": 24
+    "主胜": 34,
+    "平局": 37,
+    "客胜": 31
    },
    "avg_open": [
-    1.886,
-    3.465,
-    3.473
+    1.891,
+    3.463,
+    3.466
    ],
    "avg_close": [
-    1.902,
-    3.445,
-    3.437
+    1.926,
+    3.417,
+    3.43
    ],
    "close_probs": [
-    47.49,
-    26.22,
-    26.28
+    47.06,
+    26.52,
+    26.42
    ],
-   "entropy": 1.0558,
+   "entropy": 1.0584,
    "dispersion": [
-    2.96,
-    3.76,
-    4.86
+    3.19,
+    4.22,
+    4.1
    ],
    "variance": [
-    0.003,
-    0.017,
-    0.028
+    0.004,
+    0.021,
+    0.02
    ],
    "kelly_max": 1.0,
    "kelly_over1": 0,
-   "payout_avg": 0.902,
+   "payout_avg": 0.906,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-23 01:10:37",
-   "last_time_ms": 1797959437399,
+   "first_time": "2026-12-23 15:08:29",
+   "last_time_ms": 1798009709567,
    "quality": "ok",
    "home": "通德拉",
    "away": "本菲卡B队",
@@ -742,9 +287,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 51,
-    "平局": 47,
-    "客胜": 50
+    "主胜": 50,
+    "平局": 48,
+    "客胜": 49
    },
    "avg_open": [
     2.068,
@@ -752,33 +297,33 @@
     3.293
    ],
    "avg_close": [
-    1.843,
-    3.485,
-    3.837
+    1.881,
+    3.445,
+    3.812
    ],
    "close_probs": [
-    49.77,
-    26.32,
-    23.91
+    49.03,
+    26.77,
+    24.19
    ],
-   "entropy": 1.0407,
+   "entropy": 1.0456,
    "dispersion": [
-    2.72,
-    3.85,
-    6.27
+    2.87,
+    4.17,
+    6.67
    ],
    "variance": [
     0.003,
-    0.018,
-    0.058
+    0.021,
+    0.065
    ],
-   "kelly_max": 1.08,
-   "kelly_over1": 6,
-   "payout_avg": 0.917,
+   "kelly_max": 1.04,
+   "kelly_over1": 7,
+   "payout_avg": 0.922,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-23 01:11:05",
-   "last_time_ms": 1797959465838,
+   "first_time": "2026-12-23 15:10:11",
+   "last_time_ms": 1798009811967,
    "quality": "ok",
    "home": "奥林匹亚科斯",
    "away": "雅典AEK",
@@ -807,9 +352,9 @@
    ],
    "flip": false,
    "moved": {
-    "主胜": 49,
-    "平局": 48,
-    "客胜": 50
+    "主胜": 51,
+    "平局": 49,
+    "客胜": 51
    },
    "avg_open": [
     4.344,
@@ -817,33 +362,33 @@
     1.685
    ],
    "avg_close": [
-    3.935,
-    3.531,
-    1.762
+    3.87,
+    3.492,
+    1.795
    ],
    "close_probs": [
-    23.0,
-    25.63,
-    51.37
+    23.45,
+    25.99,
+    50.56
    ],
-   "entropy": 1.0292,
+   "entropy": 1.0351,
    "dispersion": [
-    5.76,
-    2.67,
-    2.56
+    5.98,
+    2.95,
+    3.04
    ],
    "variance": [
-    0.051,
-    0.009,
-    0.002
+    0.054,
+    0.011,
+    0.003
    ],
-   "kelly_max": 1.11,
-   "kelly_over1": 2,
-   "payout_avg": 0.904,
+   "kelly_max": 1.06,
+   "kelly_over1": 3,
+   "payout_avg": 0.906,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-23 01:11:34",
-   "last_time_ms": 1797959494859,
+   "first_time": "2026-12-23 15:07:34",
+   "last_time_ms": 1798009654490,
    "quality": "ok",
    "home": "阿布罗斯",
    "away": "因弗内斯",
@@ -857,58 +402,58 @@
   },
   "11": {
    "mid": "4577975",
-   "n_companies": 40,
+   "n_companies": 50,
    "open_fav": "主胜",
    "close_fav": "主胜",
    "open_votes": [
-    40,
+    50,
     0,
     0
    ],
    "close_votes": [
-    40,
+    50,
     0,
     0
    ],
    "flip": false,
    "moved": {
-    "主胜": 17,
-    "平局": 18,
-    "客胜": 26
+    "主胜": 32,
+    "平局": 28,
+    "客胜": 32
    },
    "avg_open": [
-    2.256,
-    3.069,
-    2.932
+    2.262,
+    3.055,
+    2.931
    ],
    "avg_close": [
-    2.237,
-    3.078,
-    2.987
+    2.312,
+    3.044,
+    2.932
    ],
    "close_probs": [
-    40.39,
-    29.36,
-    30.25
+    39.25,
+    29.81,
+    30.95
    ],
-   "entropy": 1.0877,
+   "entropy": 1.0908,
    "dispersion": [
-    2.7,
-    3.42,
-    4.02
+    2.77,
+    3.11,
+    3.85
    ],
    "variance": [
     0.004,
-    0.011,
-    0.014
+    0.009,
+    0.013
    ],
-   "kelly_max": 1.0,
-   "kelly_over1": 0,
-   "payout_avg": 0.903,
+   "kelly_max": 1.01,
+   "kelly_over1": 1,
+   "payout_avg": 0.907,
    "asian_conv": null,
    "eu_asian_div": null,
-   "first_time": "2026-12-23 01:12:03",
-   "last_time_ms": 1797959523627,
+   "first_time": "2026-12-23 15:08:03",
+   "last_time_ms": 1798009683492,
    "quality": "ok",
    "home": "波尔蒂芒斯",
    "away": "洛罗萨卢西塔尼亚",
