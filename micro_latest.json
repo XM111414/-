@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-27",
-  "updated_at": "2026-12-27 15:07:27",
+  "updated_at": "2026-12-27 17:08:24",
   "total": 23,
-  "with_micro": 22,
-  "coverage": 95.7,
+  "with_micro": 23,
+  "coverage": 100.0,
   "source": "zgzcw_bjop",
   "ttl_minutes": 360,
   "version": 1
@@ -1438,6 +1438,71 @@
    "handicap": 0,
    "double_choice": "主胜+平局",
    "total_p": 70.0,
+   "grade": "B"
+  },
+  "59": {
+   "mid": "4577981",
+   "n_companies": 51,
+   "open_fav": "主胜",
+   "close_fav": "主胜",
+   "open_votes": [
+    51,
+    0,
+    0
+   ],
+   "close_votes": [
+    51,
+    0,
+    0
+   ],
+   "flip": false,
+   "moved": {
+    "主胜": 32,
+    "平局": 27,
+    "客胜": 28
+   },
+   "avg_open": [
+    2.374,
+    3.13,
+    2.702
+   ],
+   "avg_close": [
+    2.396,
+    3.158,
+    2.698
+   ],
+   "close_probs": [
+    37.78,
+    28.67,
+    33.55
+   ],
+   "entropy": 1.0923,
+   "dispersion": [
+    2.63,
+    3.08,
+    2.91
+   ],
+   "variance": [
+    0.004,
+    0.009,
+    0.006
+   ],
+   "kelly_max": 0.96,
+   "kelly_over1": 0,
+   "payout_avg": 0.905,
+   "asian_conv": null,
+   "eu_asian_div": null,
+   "first_time": "2026-12-27 17:05:57",
+   "last_time_ms": 1798362357015,
+   "quality": "ok",
+   "home": "沙维什",
+   "away": "托里什恩斯",
+   "league": "葡甲",
+   "time": "18:55",
+   "match_date": "2026-12-27",
+   "handicap": 0,
+   "double_choice": "客胜+主胜",
+   "total_p": 72.8,
    "grade": "B"
   }
  }
